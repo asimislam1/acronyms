@@ -172,6 +172,7 @@ AAAA	Address Record (DNS record type: maps domain to IPv6 address)
 AAAI	Association for the Advancement of Artificial Intelligence (AI: international society, www.aaai.org)
 AACP	Advanced Airborne Command Post (US military)
 AAGR	Average Annual Growth Rate (business metric)
+AAISM	Advanced in AI Security Management (cybersecurity: certification by ISACA)
 AAL	ATM Adaptation Layer
 AAL2	ATM Adaptation Layer type 2
 AAL5	ATM Adaptation Layer type 5
@@ -308,6 +309,7 @@ AKS	Azure Kubernetes Service  (managed Kubernetes service by Microsoft)
 ALCAP	Access Link Control Application Protocol (TS 25.246 and TS 25.414)
 ALENA	French: "Accord de Libre-Échange Nord-Américain", English: "NAFTA"
 ALG	Application Level Gateways (components that inspect and modify data at application layer)
+algorithm	set of rules that solve a problem
 ALI	Automatic Location Information (location details to PSAP)
 ALOHAnet	computer networking system developed at University of Hawaii in 1971
 alpha-2		two letter code
@@ -687,6 +689,7 @@ BTW	"by the way" (slang: add extra information or smoothly change the topic)
 bummer	annoying or disappointing (slang)
 bussin'	extremely good, delicious, tasty (slang: describing the ecstasy just experienced)
 BVCI	BSSGP Virtual Connection Identifier
+BVLOS	Beyond Visual Line Of Sight
 BVPS	Book Value per Share (business metric)
 BW	BandWidth (measure of capacity)
 BWA	Broadband Wireless Access
@@ -787,6 +790,7 @@ CBC	Cell Broadcast Centre (TS 29.518)
 CBC	Cipher Block Chaining (cipher mode)
 CBC-MAC	Counter Mode Cipher Block Chaining Message Authentication Code
 CBCF	Cell Broadcast Centre Function
+CBD	CannaBiDiol (cannabis compounds that does not produced a high, "marijuana")
 CBDO	Chief Business Development Officer (executive position)
 CBIM	Common Baseline Information Model
 CBK	Common Body of Knowledge
@@ -959,8 +963,8 @@ CIoT	Cellular Internet of Things
 CIP	Critical Infrastructure Protection (process of safeguarding essential systems, networks and assets)
 CIQ	Customer Information Questionnaire
 CIRP	UN Committee on Internet-Related Policy
-CIRT	Computer Incident Response Team
-CIS	Center for Internet Security (nonprofit organization, www.cisecurity.org)
+CIRT	Computer  Incident Response Team, aka "CSIRT" (cybersecurity: specialized group of cybersecurity experts)
+CIS	Center for Internet Security (cybersecurity: nonprofit organization, www.cisecurity.org)
 CIS	Commonwealth of Independent States (Russia + 8 surrounding countries)
 CIS	Container Ingress Service
 CISA	Cybersecurity and Infrastructure Security Agency (US federal cybersecurity agency, www.cisa.gov)
@@ -978,6 +982,7 @@ CK	Cipher Key (authentication vector, TS 33.102)
 CKAN	Comprehensive Knowledge Archive Network (portal for open-source data)
 CKSN	Cipher Key Sequence Number (TS 33.102)
 CL	Confidence Level (statistics)
+clack	talk, gossip or chatter (slang)
 class 1	PSTN switch: Regional Center	- INTERNATIONAL - gateway, national center
 class 2	PSTN switch: Sectional Center	- NATIONAL - long-distance, between states
 class 3	PSTN switch: Primary Center	- REGIONAL - small geographical area, cities
@@ -1075,7 +1080,9 @@ COMU	Communications Unit
 conda	open-source, cross-platform package and environment manager (Anaconda distribution)
 CONFIG.SYS	configuration file for MS-DOS and Windows
 CONNECT	establish a tunnel		- RFC-9110,  HTTP method or verb
+CONOPS	Concept of Operations (operational concept and execution of capabilities)
 container	isolated operating system instance (engine and image)
+CONUSE	Concept of Use (intended use of a system or item)
 COO	Chief Operating Officer (executive position)
 cookies	block of HTTP data created by web server and placed on user device
 COQ	Contractor Quality (contractor responsibilities)
@@ -1268,6 +1275,7 @@ D-RAN	Distributed Radio Access Network
 D2D	Device to Device communication
 D3	Data Driven Documents (JavaScript library for data visualization, www.d3js.org)
 DA	Diameter Relay Agent
+DAA	Detect And Avoid (technologies that enable UAS to sense potential hazards)
 DaaS	Desktop as a Service (cloud concept)
 DAB	Digital Audio Broadcasting
 DAC	Digital-to-Analog
@@ -1548,6 +1556,7 @@ DSR	Data Set Ready       (RS-232 line)
 DSRC	Dedicated Short-Range Communication service (IEEE 802.11p, V2X)
 DSRK	Domain-Specific Root Key
 DSS	Data Security Standard (cybersecurity: formalized guidelines to sensitive data)
+DSS	Discovery and Synchronization Service (enables drones to discover each other)
 DSS	Dynamic Spectrum Sharing
 DSS1	Digital Subscriber signaling System No. 1 (ITU-T I.411)
 DSSS	Direct-Sequence Spread Spectrum            (spread-spectrum modulation technique)
@@ -1917,6 +1926,7 @@ f-OFDM	filtered Orthogonal Frequency Division Multiplexing
 F-TEID	Fully Qualified Tunnel Endpoint Identifier (GTP, IP address + TEID)
 F1	Formula One (FIA's highest class of motor racing)
 F1AP	NG-RAN; F1 application protocol (TR 38.473)
+F5	F5 Networks (US company, provides application security and solutions, www.f5.com)
 FA	Field Acceptance (acceptance testing)
 FAA	Federal Aviation Administration (aviation: US civil aviation agency, www.faa.gov)
 FaaS	Functions as a Service (cloud concept: stateless, event-triggered, ephemeral)
@@ -2118,6 +2128,7 @@ FTTx	Fiber to the "x" technologies
 FTW	"for the win" (slang: expression of affirmation or strong approval)
 FUBAR	"f**ked up beyond all recognition" (slang: situation beyond repair)
 FUD	Fear, Uncertainty, Doubt (business term)
+function	code that perform a specific task and returns a value, not all functions are methods
 fungible	interchangeable, of same value (example: dollar)
 FUP	Fair Usage Policy
 FW	Fire Wall (network security system that filters internet traffic)
@@ -2733,7 +2744,7 @@ IPLMN	Interrogating Public Land Mobile Network
 IPM	Internal Project Management Office (business position or term)
 IPME	IMS-based PSS and MBMS Streaming Synchronization Enhancements (TR 26.852)
 IPME	Internet Protocol Messaging
-IPMI	Intelligent Platform Management Interface
+IPMI	Intelligent Platform Management Interface (hardware-level monitoring and management)
 IPMN	Interactive Protocol for Mobile Networking
 IPMP	IP network Multi-Pathing (Solaris fault and load control for NICs)
 IPng	Internet Protocol Next Generation
@@ -3011,6 +3022,7 @@ L4	astronomy:  Lagrange Point 4 at 93M miles/150 Mkm at 60 deg ahead of Earth
 l8r	"later"  (numeronym)
 LA	Location Area (LA --> many RA --> many URA)
 LAA	Licensed Assisted Access
+LAANC	Low Altitude Authorization and Notification Capability (FAA system for drones)
 LAC	Link Access Control
 LAC	Location Area Code
 LAC	Logical Access Control (tools/protocols for ID, authentication, authorization and accounting)
@@ -3336,6 +3348,7 @@ MEOSAR	Medium Earth Orbiting Search and Rescue
 MEPM	Multi-Access Edge Computing Platform Manager
 MER	Message Error Rate
 MERS	Middle East Respiratory Syndrome (medical: viral infection)
+method 		code that is associated with a class or object in OOP, all methods are functions
 METR	Model Evaluation & Threat Research (AI: nonprofit that scientifically measures threats from AI systems)
 metric system		meter, kilogram, liter  (aka "SI" International System of Units)
 MEX	MATLAB executable (provides interface with C, C++ or Fortran functions)
@@ -3456,7 +3469,7 @@ MON	Monitor (generic)
 MongoDB	open-source, cross-platform, distributed document-based database
 MOP	Method of Procedure (document with steps/instructions)
 MORAN	Multi-Operator Radio Access Network
-MOS	Mean Opinion Score
+MOS	Mean Opinion Score (metric: overall quality of a stimulus or system, www.itu.int/rec/T-REC-P.800.1)
 MOS	Metal-Oxide-Semiconductor (layered structure used in electronics, i.e. wafer, chip)
 MOSFET	Metal Oxide Semiconductor Field-Effect Transistor (used to switch and amplify signal)
 MOSI	Master Out, Slave In (SPI wire, carries data from master to slave)
@@ -3632,6 +3645,7 @@ NAPS	Northbound APIs
 NAPT	Network Address and Port Translation
 NAPTR	Name Authority Pointer, resource record in DNS (RFC-2915)
 NARA	National Archives and Records Administration (prepare/publish US private/public laws)
+NAS	National Airspace System (US aviation network managed by the FAA, www.faa.gov/air_traffic/nas)
 NAS	Network Access Server (VPN endpoint)
 NAS	Network-Attached Storage (ISM data storage, networked)
 NAS	Non-Access Stratum, 4G: eNodeB-MME, 5G: NR-AMF (layer 3, TS 24.501)
@@ -4312,7 +4326,7 @@ PHP	Hypertext Preprocessor (open-source server-side scripting language)
 PHS	Personal Handyphone System (pre-2G)
 PHY	L1 Physical Layer:	  transmission/reception of raw bits over a medium
 PHY	Physical Layer	(OSI layer 1)
-pi	= 22/7, ratio of circle's circumference to diameter (mathematical constant)
+pi	ratio of a circle's circumference to diameter (mathematical constant, = 22/7, 355/113, 3.14159)
 PIA	Privacy Impact Assessment (identifying and assessing privacy risks)
 PIAKAP	Private Identification, Authentication and Key Agreement Protocol
 PIC	Point In Call
@@ -4461,6 +4475,7 @@ PRI	ISDN Primary Rate Interface (30 B-channels and 1 D-channel)
 PRK	Photorefractive Keratectomy (corrective eye surgery)
 PRN	Pseudo-Random Noise
 PRNG	Pseudorandom Number Generators (use deterministic algorithms: appears random, but depends on seed values)
+procedure	code that performs a series of actions to carry out a task
 ProSe	Proximity-based Services (TS 23.304)
 proxy	intermediary between a client and the internet (port 8080)
 PRS	Positioning Reference Signal
@@ -4670,7 +4685,7 @@ RedShift	Amazon big data analytics & data warehouse on cloud (AWS service)
 reduce	shuffle, sort, reduce (big data processing concept)
 ReFS	Resilient File System (Windows Server 2012 file system format based on COW)
 REG	Register (storage element that holds data until the next clock edge)
-REGEX	Regular Expression (match, find, or manipulate text in programming languages)
+REGEX	Regular Expression (search pattern used to match, find, validate or manipulate text)
 ReiserFS	Reiser Family File Systems (file system)
 REIT	Real Estate Investment Trusts (finance: company that owns and operates income-producing real estate)
 ReLU	Rectified Linear Unit 		(AI: activation function in NN, introduces non-linearity)
@@ -4730,7 +4745,7 @@ RIPv2	Routing Information Protocol version 2 (hop counts, classless, does suppor
 RIR	Regional Internet Registry (RFC-7020, IANA nonprofit for IP resources, NRO:  ARIN, RIPE NCC, APNIC, LACNIC, and AFRINIC, aso.icann.org)
 RISC	Reduced Instruction Set Computer (ISA classification for processor architecture)
 RIT	Radio Interface Technologies
-rizz	charm, charisma, or the ability to attract someone (slang: romantic and social context)
+rizz	charm, charisma or the ability to attract someone (slang: romantic and social context)
 RJ	Registered Jack (standardized network interface)
 RJ-11	Registered Jack-11, 6P2C	- one telephone/fax line
 RJ-12	Registered Jack-12, 6P6C	- one telephone/fax line
@@ -4863,6 +4878,7 @@ RTFM	"read the f**king manual" (slang: reply to a question whose answer is paten
 RTK	Real-Time Kinematic
 RTL	Register Transfer Language (use to describe micro-operations in CPUs)
 RTM	Rear Transition Modules (enables I/O connectivity without disturbing front-panel wiring)
+RTM	Requirements Traceability Matrix (document or tool that maps each requirement to related artifacts)
 RTMFP	Real-Time Media Flow Protocol
 RTMI	Radio Telefono Mobile Integrato
 RTN	Return Link
@@ -5051,6 +5067,7 @@ SDRAM	Synchronous Dynamic RAM (memory: RAM classification, sync to clock, older 
 SDS	Software-Defined Storage (data storage concept)
 SDSF	Structured Data Storage Function (5G network function)
 SDSL	Symmetric Digital Subscriber Line (2.3 Mbps downstream and upstream)
+SDSP	Supplemental Data Service Provider (data provider for UAS operations, UTM framework)
 SDU	Service Data Unit (packets received by a layer, also see "PDU")
 SDWN	Software-Defined Wireless Network
 SDXC	Secure Digital Extended Capacity (memory card)
@@ -5124,6 +5141,7 @@ sh	Bourne Shell (CLI used in UNIX-like OS, by Stephen Bourne, 1977)
 SHA-1	Secure Hash Algorithm-1    (RFC-4634, 160-bit hash function, algorithm, 1995, compromised)
 SHA-256	Secure Hash Algorithm-256  (RFC-6235, 256-bit hash function, algorithm, 2001, secure)
 SHA-512	Secure Hash Algorithm-512  (RFC-6235, 512-bit hash function, algorithm, 2001, secure)
+shade	"shade" or "throwing shade" (slang: subtle, indirect insult delivered via sly comment rather than direct attack)
 SHCCH	Shared Channel Control Channel
 SHCH	Shared Channel
 shell	command interpreter that processes user input
@@ -5336,6 +5354,7 @@ SRI	Satellite Radio Interface (feeder link)
 SRI	Send Routing Information
 SRID	Spatial Reference System Identifiers (GIS coordinate unique values)
 SRIT	Set of Radio Interface Technologies
+SRM	Safety Risk Management (systematic process for identifying and accessing hazards)
 SRM	Service Request Management (ITIL process)
 SRM	Supplier Relationship Management (business software)
 sRNC	serving Radio Network Controller
@@ -5447,6 +5466,7 @@ STX	Start of TeXt			  2 0x02 (ASCII/ISO 1745 control character)
 SU	Single User
 SU-MIMO	Single-User Multiple-Input Multiple-Output
 SUA	SCCP User Adaptation (RFC-3868)
+SUA	Special Use Airspace (permanent or long-term designated airspace)
 SUB	SUBstitute			 26 0x1A (ASCII/ISO 1745 control character)
 SUCI	Subscription Concealed Identifier (5G identifier, TS 23.003)
 SUID	Saved User ID      (POSIX UID: stores EUID when it is temporarily changed)
@@ -5570,6 +5590,7 @@ TDP	Trigger Detection Point
 TDR	Threat Detection and Response
 TDRSS	Tracking and Data Relay Satellite System
 TE	Terminal Equipment
+tea	gossip, truth, juicy information or drama (slang: inside scoop someone wants to hear)
 Teams	Microsoft's web conferencing (communication and collaboration tool)
 TECO	Text Editor & Corrector (text editor and programming language, 1962)
 TED	Technology, Entertainment, Design (conferences by Sapling Foundation, www.ted.com)
@@ -5588,6 +5609,7 @@ TETRA	Trans-European Trunked Radio System (ETSI private mobile radio standard)
 Tez	Apache open-source framework for big data processing using MapReduce
 TF	TensorFlow (AI: machine learning library by Google)
 TFR	Temporary Flight Restrictions (aviation: geographically-limited, short-term, airspace restriction in US)
+TFR	Temporary Flight Restrictions (non-permanent airspace restriction)
 TFS	Tape File System for magnetic tapes)
 TFT	Traffic Flow Template
 TFTP	Trivial File Transfer Protocol (UDP, simple file transfer, RFC-1350, port 69)
@@ -5595,6 +5617,7 @@ TFW	"that feeling when" (slang: express an emotional reaction or relatable momen
 TGARCH	Threshold GARCH (statistics: time-varying volatility in time series)
 TGIF	"thanks God it's Friday" (slang: celebrate end of workweek, arrival of weekend)
 than	used for comparisons (English grammer)
+THC	TetraHydroCannabinol (cannabis compounds that produced a high, "marijuana")
 then	used for time or sequence of events (English grammer)
 thx	"thanks" (slang: quickly express gratitude)
 TI	Texas Instruments Incorporated (US semiconductor company, www.ti.com)
@@ -5873,10 +5896,11 @@ USD	United States Dollar (currency)
 USDA	US Department of Agriculture (US federal agency, www.usda.gov)
 USIM	Universal Subscriber Identity Module (TS 31.102)
 USMCA	United States-Mexico-Canada Agreement
-USNG	United States National Grid (UTM-based location reference system)
+USNG	United States National Grid (Mercator UTM-based location reference system)
 USP	Universal Signaling Point (Nortel)
 USP	User Services Platform (BBF TR-369)
 USPP	Universal Subscriber Profile Platform
+USS	UAS Service Supplier (FAA approved companies for drone operations)
 USSD	Unstructured Supplementary Service Data
 USSR	Union of Soviet Socialist Republics (1922-1991, now called CIS)
 UT	User Terminal
@@ -5886,10 +5910,10 @@ UTF	Unicode Transformation Format (character encoding, see UTF-8, UTF-16, UTF-32
 UTF-16	Unicode Transformation Format-16 (character encoding, 2-4 variable bytes, RFC-2781)
 UTF-32	Unicode Transformation Format-32 (character encoding,   4 fixed bytes)
 UTF-8	Unicode Transformation Format-8  (character encoding, 1-4 variable bytes, RFC-3629)
-UTM	UAS Traffic Management
-UTM	Unified Thread Management (cybersecurity: multiple security functions in a single platform)
-UTM	Universal Transverse Mercator (geographic notation for longitude & latitude)
-UTM	Urchin Tracking Module, tracking text added to URL
+UTM	UAS Traffic Management (management of low-altitude drone operations)
+UTM	Unified Threat Management (cybersecurity: multiple security functions in a single platform)
+UTM	Universal Transverse Mercator (geographic notation for longitude and latitude)
+UTM	Urchin Tracking Module (tracking text added to URL)
 uTorrent	file sharing P2P protocol (BEP-29, bittorrent.org)
 UTP	Unshielded Twisted Pair (twisted-pair cable)
 uTP	uTorrent Transport Protocol (BEP-29, bittorrent.org)
