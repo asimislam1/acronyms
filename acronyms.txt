@@ -180,6 +180,7 @@ AAMC	Association of American Medical Colleges (non-profit academic organization 
 AAN	Aerial Access Network, with IAL:  VSAT - SL - IAL - FL - gateway - CN/PDN
 AARP	American Association of Retired Persons (US, non-profit for over-50 Americans, www.aarp.org)
 AAU	Active Antenna Unit
+AAVE	African American Vernacular English (slang terms from Black communities, music and media)
 ABA	American Banking Association, or RTN, 9-digits (banking)
 ABAC	Attribute-Based Access Control (cybersecurity: access control, permissions based on attributes)
 ABC	American Broadcasting Companies (TV channel)
@@ -498,6 +499,9 @@ AU	Access Unit (antenna components on tower, connects to UE)
 AuC	Area under Curve (statistics: evaluation metric)
 AuC	Authentication Center (2G GSM, 3G UMTS, 4G LTE, database)
 AUP	Acceptable Use Policy (guidelines and rules to define usage of resources)
+aura	coolness, presence or confident energy (slang: describe a person’s confidence and magnetic presence)
+aura framing	intentionally doing things to look cool, stylish or charismatic (slang: building "aura" without trying too hard)
+aura points	imaginary scores that measure "aura" (slang: how vibe-worthy someone’s actions)
 Aurora	MySQL and PostgreSQL DB (AWS service: database, MySQL and PostgreSQL)
 AUSF	Authentication Server Function (5G network function, TS 23.501, TS 29.509)
 AUTN	Authentication Token (authentication vector, TS 33.102)
@@ -587,7 +591,7 @@ BEP	BitTorrent Enhancement Proposal (formal design document, bittorrent.org)
 BER	Bit Error Rate
 BERT	Bidirectional Encoder Representations from Transformers (AI: 2018 NLP model by Google, language understanding)
 BESS	Battery Energy Storage System
-bet	agreement or confirmation (slang)
+bet	agreement or confirmation (slang: can also mean “challenge accepted")
 BETRS	Basic Exchange Telephone Radio Service
 BFD	Bi-directional Fault Detection
 BFF	"best friends forever" (slang)
@@ -654,6 +658,7 @@ bps	bits  per second
 Bps	bytes per second
 BPSK	Binary Phase Shift Keying                  (digital signal modulation technique)
 BR	Bit Rate
+brainrot	mental deterioration (slang: consuming excessive low-quality online content)
 BRAS	Broadband Remote Access Server
 BRAS	Broadband Remote Access Server (ISP edge device, provides AAA, IP assignment, QoS, encryption, etc.)
 BRB	be right back (slang: signal a short, temporary pause in conversation or activity)
@@ -687,6 +692,7 @@ BTS	Base Transceiver Station (2G GSM)
 BTU	British Thermal Unit (heat energy required to raise temperature of one pound of water by one Fahrenheit)
 BTW	"by the way" (slang: add extra information or smoothly change the topic)
 bummer	annoying or disappointing (slang)
+bussin	extremely good (slang: anything exceptionally impressive)
 bussin'	extremely good, delicious, tasty (slang: describing the ecstasy just experienced)
 BVCI	BSSGP Virtual Connection Identifier
 BVLOS	Beyond Visual Line Of Sight
@@ -755,6 +761,7 @@ CAN	Controller Area Network (message-based protocol for micro-controllers and de
 CAP	CAMEL Application Part (TS 29.078)
 CAP	Carrierless Amplitude Phase Modulation     (digital signal modulation technique, variant of QAM)
 cap	indicate that someone is lying, exaggerating, or making a false statement (slang: "no cap" is opposite)
+cap	lie, something untrue (slang: call out exaggerations or dishonesty)
 CAPA	Corrective Action Preventive Action
 CapEx	Capital Expenditure (business metric)
 CAPIF	Common API Framework
@@ -933,7 +940,7 @@ char		data type, primitive:  single characters ('A', '!')
 charm	automates business logic in software packages (Juju operator)
 cHDLC	Cisco High-Level Data Link Control
 CHF	Charging Function (5G function, TS 23.501, TS 32.240)
-chill	relax, calm down (slang)
+chill	relaxed, calm, easygoing or casually hang out  (slang: used describe people, moods, situations)
 CHIPS	Clearing House Interbank Payments System (banking)
 CHIPS Uid	Clearing House Interbank Payments System Universal Identifier (banking)
 CHK	CHecKsum (TCP flag, 1-bit, verify integrity of segment during transmission)
@@ -982,7 +989,7 @@ CK	Cipher Key (authentication vector, TS 33.102)
 CKAN	Comprehensive Knowledge Archive Network (portal for open-source data)
 CKSN	Cipher Key Sequence Number (TS 33.102)
 CL	Confidence Level (statistics)
-clack	talk, gossip or chatter (slang)
+clack	talk, gossip, chatter, nonsense, bulls**t (slang: from sound of heels on a sidewalk)
 class 1	PSTN switch: Regional Center	- INTERNATIONAL - gateway, national center
 class 2	PSTN switch: Sectional Center	- NATIONAL - long-distance, between states
 class 3	PSTN switch: Primary Center	- REGIONAL - small geographical area, cities
@@ -1084,6 +1091,7 @@ CONOPS	Concept of Operations (operational concept and execution of capabilities)
 container	isolated operating system instance (engine and image)
 CONUSE	Concept of Use (intended use of a system or item)
 COO	Chief Operating Officer (executive position)
+cooked	completely defeated, ruined, exhausted, (slang: often used in a dramatic or humorous way)
 cookies	block of HTTP data created by web server and placed on user device
 COQ	Contractor Quality (contractor responsibilities)
 CORBA	Common Object Request Broker Architecture (middleware framework developed by OMG)
@@ -1136,6 +1144,7 @@ CR LF	Carriage Return Line Feed (move cursor to start of current line and move t
 CRA	Coordinated Robust Authentication
 CRADA	Cooperative Research And Development Agreement (agreement between a government and another entity for R&D)
 CRAN	see "C-RAN"
+crash out	suddenly, uncontrollably angry or distressed (slang: really mad or upset, lose self control)
 CRB	Common Resource Block (TS 38.211, NR Channels)
 CRBN	Charging Rule Base Name
 CRC	Cyclic Redundancy Check (error detection in digital networks and storage)
@@ -1374,6 +1383,7 @@ DEI	Drop Eligible Indicator
 deka-	da, 10 power   1	- numeric, see also "prefix"
 DEL	Delete				127 0x7F (ASCII/ISO 1745 control character)
 DELETE	remove				- RFC-9110,  HTTP method or verb,  CRUD DELETE operation
+delulu	"delusional" (slang: used playfully to describe unrealistic or overly hopeful beliefs)
 DEMUX	De-Multiplexer  (separates 1 signal into 2^n signals; one to many)
 DeNB	Donor eNB(evolved-NodeB)
 deprecated	definition: not recommended, better options available or impending upgrade
@@ -1491,6 +1501,7 @@ DOHC	Double Overhead Camshaft (engine design with two camshafts in combustion ch
 DOJ	US Department of Justice (US federal department, www.justice.gov)
 DOL	Department of Labor (US federal department, www.dol.gov)
 DOM	Document Object Model (programming interface for web documents, W3C standard)
+dope	cool, excellent or impressive (slang: praise something stylish, exciting or impressive)
 DORA	DevOps Research and Assessment
 DORA	Digital Operational Resilience Act (cybersecurity: compliance standard)
 DoS	Denial of Service (cybersecurity: type of cyber-attack)
@@ -1936,7 +1947,7 @@ FAFO	"f**k around, find out" (slang: actions have consequences)
 FAIR	Findable, Accessible, Interoperable and Reusable (typically for open datasets)
 FAISS	Facebook AI Similarity Search (AI: open-source libraries for ANN search algorithm)
 FALD	Full-Array Local Dimming (video display technology)
-fam	close friend, family (slang)
+fam	close friend, family, trusted people, inner circle (slang: expresses familiarity, loyalty and affection)
 FAN	Fixed Access Network
 FANS	Fixed Access Network Sharing (sharing network to reduce operator costs)
 FAO	Food and Agriculture Organization of UN (www.fao.org)
@@ -1946,6 +1957,7 @@ FAQ	Frequently Asked Questions
 FAR	Federal Acquisition Regulation (US DoD, purchasing rules for the DoD)
 FAR	Fixed Assets Register
 FAR	Forwarding Action Rule (SMF rules to UPF)
+farm aura	do something to enhance one’s coolness, style or charisma (slang: build "aura")
 FAS	Frequency Assignment Subcommittee (US agency for federal spectrum assignments, NTIA)
 FAST	Features from Accelerated Segment Test (algorithm to detect strong changes in intensity)
 FAT	Factory Acceptance Test (acceptance testing)
@@ -2014,7 +2026,7 @@ FIFO	First-In, First-Out (scheduling algorithm)
 FIG	Fast Information Group
 FIN	FINish (TCP flag, 1-bit, no more data from sender, terminate connection)
 FinCEN	Financial Crimes Enforcement Network (banking: US Treasury bureau, www.fincen.gov)
-finna	going to, intending to (slang)
+finna	going to, intending to (slang: originating from “fixing to”)
 FiOS	fiber-optic network for TV, internet and phone services by Verizon
 FIPS	Federal Information Processing Standards (US standards published by NIST, www.csrc.nist.gov)
 FIRST	Forum of International Response and Security Teams (www.first.org)
@@ -2025,6 +2037,7 @@ FL	NTN Feeder Link (HAPS to CN)
 flac	Free Lossless Audio Codec (media file extension)
 FLASH	Fast Low Latency Access with Seamless Handoff
 FLC	Field Level Communications
+flex	"show-off" (slang: boastfully display something to impress others)
 Flink	Apache's open source data analytics tools for big data stream processing
 FLM	Field Level Management
 FLM	Fine-Tuned Language Model (AI: LLM base model adapted with domain-specific data, NLP model)
@@ -2085,7 +2098,7 @@ FR2	Frequency Range 2:  24.25 GHz -  52.6 GHz  (TS 38.104, 5G mmWave)
 FRA	Future Radio Access
 FRAG	Fragment (large data packet split into smaller parts)
 FRAG	Fragmentation (UDP option, fragmentation and reassembly)
-frag	to kill an enemy in a single person shooter computer game (slang)
+frag	kill or eliminate in FPS computer game (slang: kill an enemy player in an FPS)
 frak	sanitized F-word from Battlestar Galactica TV series
 FRAM	Ferroelectric RAM (memory:  uses ferroelectric layer to store data)
 frame	layer 2 PDU, L2 data link
@@ -2188,8 +2201,8 @@ GDPR	EU General Data Protection Regulation (data privacy & security laws, gdpr.e
 GEA	GPRS Encryption Algorithm
 GELU	Gaussian Error Linear Unit	(AI: activation function in NN, introduces non-linearity)
 GENB-ID	Global ENodeB Identity (MCC+MNC+ENB-ID)
-Generation	born 1901–1927	"Greatest Generation"	Great Depression and WWII, resilience and civic duty 
-Generation	born 1928–1945	"Silent Generation"	post-Depression and WWII, conformist and disciplined 
+Generation	born 1901–1927	"Greatest Generation"	Great Depression and WW-I, resilience and civic duty 
+Generation	born 1928–1945	"Silent Generation"	post-Depression and WW-II, conformist and disciplined 
 Generation	born 1946–1964	"Baby Boomers"		economic expansion, civil rights, consumer culture 
 Generation	born 1965–1980	"Gen X"			Cold War end, personal computing, early internet culture, independent
 Generation	born 1981–1996	"Gen Y"/"Millennials"	Y2K, 9/11, Great Recession, tech-savviness and social consciousness 
@@ -2343,6 +2356,7 @@ GTT	Global Title Translation (SS7 equivalent to IP routing, ITU Q.713)
 GUA	Global Unique Address (unique IP address across all internet)
 GUAMFI	see "GUAMI"
 GUAMI	Globally Unique AMF Identifier (5G, TS 23.003, 48-bits, PLMNID + AMFID)
+gucci	"good", "cool", "fine", "all good" (slang: everything is okay or going well)
 GUI	Graphical User Interface
 GUID	Globally Unique Identifier, also "UUID" (unique 128-bit value to identify objects, data or entities, RFC-4122)
 GUMMEI	Global Unique MME Identity (TS 23.003)
@@ -2420,6 +2434,7 @@ HID	Human Interface Device (ex: keyboard, mouse, joystick)
 HIDS	Host-based Intrusion Detection System (cybersecurity: security software installed on an individual device)
 HiFi	High-Fidelity (audio, high-quality of audio reproduction)
 HIG	Human Interface Guidelines (guide to designing applications for GNOME)
+highkey	openly, intensely or very obviously (slang: strong, clear, openly expressed feelings or opinions)
 HIP	Host Identity Protocol (RFC-4423)
 HIPAA	Health Insurance Portability and Accountability Act (US medical privacy law)
 HITL	Human oversight of AI systems
@@ -3112,7 +3127,7 @@ LIPA	Local IP Access
 LIR	Local Internet Registry (manage IP address allocated by RIR, usually ISPs)
 LISP	Locator/Identifier Separation Protocol (RFC-6830)
 list		data type, composite:     ordered collection of elements, often same type ([1, 2, 3])
-lit	exciting, fun, amazing (slang)
+lit	exciting, fun, amazing (slang: describe parties, music, outfits or any high-energy vibe)
 LIU	Line Interface Units
 LIW	Long Instruction Word (ISA classification)
 LL	Log Loss (statistics: evaluation metric)
@@ -3145,6 +3160,7 @@ LOB	Large Object (information storage in databases)
 LOB	Line Of Business (business term)
 LoBF	Line of Best Fit (AI: supervised ML model)
 LOC	Localizer (aviation: lateral guidance for runway approach)
+locked in	fully focused, committed (slang: locked onto a task, goal or performance)
 LoF	Loss of Frame
 logic	"logic operator" or "logic gate": AND, OR, NOT, NAND, NOR, XOR, XNOR
 Logstash	ETL tool for ElasticSearch (big data, ELK)
@@ -3155,6 +3171,7 @@ LoRA	Low Rank Adaptation (AI: fine tuning models)
 LoS	Line of Sight
 LoS	Loss of Signal
 LoST	Location to Service Translation protocol (RFC-5222)
+lowkey	subtly, secretly or mildly (slang: downplay a feeling, opinion or desire)
 LoWPAN	Low-Power Wireless Personal Area Networks
 Lp	Planck length 	   = 1.616255×10^−35 m  (smallest meaningful length in current physics)
 LPC	Linear Predictive Coding (speech coding standard for GSM)
@@ -3383,6 +3400,7 @@ MICO	Mobile Initiated Connection Only
 micro-	µ,  10 power  -6	- numeric, see also "prefix"
 microSD	micro Secure Digital (memory card)
 microSDHC	micro Secure Digital High Capacity Card (memory card)
+mid	mediocre or underwhelming (slang: not terrible, not great, just disappointingly average)
 MIDAS	Market Interpretation/Data Analysis System (market analytics framework)
 midhaul		transport network between radio-DU and radio-CU
 midi	Musical Instrument Digital Interface (media file extension)
@@ -3811,6 +3829,7 @@ Nnssf	5G Service-Based Interface exhibited by NSSF
 NNTP	Network News Transfer Protocol (TCP, RFC-977, port 119)
 Nnwdaf	5G Service-Based Interface exhibited by NWDAF
 NO	Network Operator
+no cap	no lie, for real (slang: emphasize that a statement is truthful and not exaggerated)
 NOA	called party Nature of Address
 NOAA	National Oceanic and Atmospheric Administration (US meteorological agency, www.noaa.gov)
 NOC	Network Operations Center (also known as OMC)
@@ -4690,6 +4709,7 @@ ReiserFS	Reiser Family File Systems (file system)
 REIT	Real Estate Investment Trusts (finance: company that owns and operates income-producing real estate)
 ReLU	Rectified Linear Unit 		(AI: activation function in NN, introduces non-linearity)
 rem	CSS/HTML styles:  root element with scalable size relative to root font size
+rent free	someone or something occupying your mind obsessively or effortlessly (slang: used as insult)
 REPL	Read, Evaluate, Print, Loop
 REQ	Job Requisition (internal, approved request to hire for a specific role)
 REQ	Request (UDP option, UDP packet-level acknowledgments)
@@ -5199,6 +5219,7 @@ SL	SideLink, D2D communication (TR 38.885)
 SLA	Service Level Agreement (agreement: contractual arrangement)
 SLAAC	State-Less Address Auto-Configuration
 SLAM	Simultaneous Localization and Mapping (XR concept)
+slay	do something extremely well (slang: used as praise)
 SLB	Server Load Balancing
 SLED	State, Local and Education (cybersecurity: government agencies, including schools and universities)
 SLEE	Service Logic Execution Environment
@@ -5490,6 +5511,7 @@ SVN	Storage Virtual Machines (formerly known as Vservers)
 SVP	Senior Vice President (executive position)
 SW	Software (programs to direct a computer to perform specific activities)
 SW-CDMA	Satellite Wideband Code Division Multiple Access
+swag	presenting oneself in cool, confident and stylish way (slang: someone’s fashionable, confident personal style)
 SWAT	Special Weapons and Tactics (law enforcement unit)
 SWG	Secure Web Gateway (cybersecurity: monitors, filters and enforces policies on web traffic)
 SWG 	Security Working Group (cybersecurity: teams that oversee, guide and enhance security practices)
@@ -5690,6 +5712,7 @@ torrent	P2P method of distributing files over internet, BitTorrent protocol
 ToS	Type of Service
 TOSLINK	Toshiba Link (digital audio connector, legacy, aka Optical)
 TOTP	Time-based One-Time Password (RFC-6238, time-synchronized OTP)
+touch grass	log off, go outside (slang: insult implying someone is out of touch with reality)
 Tp	Planck temperature = 1.416784×10^32  K  (highest theoretically possible temperature)
 tp	Planck time 	   = 5.391247×10^−44 s  (smallest meaningful time in current physics)
 TPA	Third-Party Administrator
@@ -5773,6 +5796,7 @@ TWAN	Trusted WLAN Access Network
 TWAP	Trusted WLAN Access Point
 TWC	Three-Way Calling
 TWDP	Two-Wave with Diffuse Power
+tweaking	overreacting, acting dramatic or behaving strangely (slang: usually in playful or exaggerated way)
 TWI	Two Wired Interface (short-distance communication protocol, also I2C)
 TWIF	Trusted WLAN Inter-Working Function
 twinax	twinaxial cable (shielded copper cable for high-speed, short-distance data transmission)
@@ -5988,6 +6012,7 @@ VHF	Very High Frequency	 30 MHz - 300 MHz, radio, TV, FM
 VHTS	Very High Throughput Satellites
 vi	text editor available in UNIX/Linux
 VIAPA	Video, Imaging and Audio for Professional Applications (3GPP Release 17)
+vibe	overall feeling or mood of a person, place or situation (slang: used to describe good or bad energy)
 VIBGYOR	violet, indigo, blue,, green, yellow, orange, red
 VIF	Virtual Interface
 VIM	Virtualized Infrastructure Manager
@@ -6169,6 +6194,7 @@ WND	WiNDow (TCP flag, 16-bits, communicate size of receive window to sender)
 WNN	Wireless Network Node
 WO	Work Order (internal document outlining tasks to be completed)
 WOFDM	Wideband Orthogonal Frequency Division Multiplexing
+woke	socially aware (slang: especially about racism and inequality)
 WOLA	Weighted Overlap and Add
 WORA	Write Once Run Anywhere   (Sun Microsystem 1995 slogan for JAVA, also "WORE")
 WORE	Write Once Run Everywhere (Sun Microsystem 1995 slogan for JAVA, also "WORA")
