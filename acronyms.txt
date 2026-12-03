@@ -233,6 +233,7 @@ AD	Administrative Distance:  200	iBGP
 AD	Administrative Distance:  255	unusable
 AD	Latin: "Anno Domini", English: "in the year of our Lord", events after birth of Christ
 ad hoc	Latin: "to this",  English: "for this purpose", "as-needed"
+ADA	Americans with Disabilities Act (1990 US federal law that prohibits discrimination against people with disabilities)
 Ada	structured, statically typed, object-oriented high-level programming language (www.adaic.org)
 ADAS	Advanced Driver Assistance Systems
 adb	Android Debug Bridge
@@ -302,10 +303,10 @@ AJAX	Asynchronous JavaScript transfer (techniques to create web applications)
 AK	Anonymity Key
 AK-47	Avtomat Kalashnikov 1947 (automatic gas-operated assault rifle)
 AK-74	Avtomat Kalashnikov 1974 (automatic gas-operated assault rifle)
-AKA	"also known as" (slang: alias, nickname, username, title or humorous description)
-AKA	Authentication and Key Agreement (credential procedure)
-AKM	Authentication and Key Management (IEEE 802.11i, RFC-3748)
-AKMA	Authentication and Key Management for Applications (TS 33.535)
+aka	"also known as" (slang: alternate name)
+AKA	Authentication and Key Agreement (cryptography: authentication procedure, RFC-3310)
+AKM	Authentication and Key Management (cryptography: IEEE 802.11i, RFC-3748)
+AKMA	Authentication and Key Management for Applications (cryptography: TS 33.535)
 AKS	Azure Kubernetes Service  (managed Kubernetes service by Microsoft)
 ALCAP	Access Link Control Application Protocol (TS 25.246 and TS 25.414)
 ALENA	French: "Accord de Libre-Échange Nord-Américain", English: "NAFTA"
@@ -476,6 +477,7 @@ ATF	Alcohol, Tobacco, Firearms and Explosives Bureau (US federal agency, www.atf
 ATG	Air to Ground
 ATGW	Access Transfer Gateway (IMS)
 ATIM	Announcement Traffic Indication Message
+ATIN	Adoption Taxpayer Identification Number (TIN type issued by IRS, child pending adoption, temporary)
 ATIS	Alliance for Telecommunications Industry Solutions, USA (standards organization, www.atis.org)
 ATK	Accessibility Toolkit (open source software library by GNOME Project)
 ATLAS	Adversarial Threat Landscape for AI Systems (cybersecurity:  MITRE knowledge base, threatatlas.ai)
@@ -572,7 +574,7 @@ BCH	Broadcast Channel (PHY-MAC transport channel)
 BCL	Business Customer Location
 BCM	Bearer Control Mode
 BCP	Best Current Practice (IETF level of performance documents, RFC-1818)
-BCP	Business Continuity Plan (risk management: contingency plan)
+BCP	Business Continuity Plan (risk management: ensures ongoing operations during disruptions)
 bcrypt	hash algorithm
 BCSM	Basic Call State Model (MSC/VLR call model)
 BD	Billing Domain (billing device or system)
@@ -600,7 +602,7 @@ BFTP	Background File Transfer Program (TCP/UDP, port 153)
 BG	Border Gateway
 BGA	Ball Grid Array (surface-mount packaging for integrated circuits)
 BGCF	Breakout Gateway Control Function (IMS)
-BGP	Border Gateway Protocol (network layer, routing protocol between networks, RFC-4271, port 179)
+BGP	Border Gateway Protocol (routing protocol between networks, RFC-4271, port 179)
 BH	BackHaul - transport between radio-CU and core network
 BHCA	Busy Hour Call Attempts (telecommunication metric)
 BHCC	Busy Hour Call Completions (telecommunication metric)
@@ -633,6 +635,7 @@ BLM	Black Lives Matter (social movement for racial justice)
 BLOB	Binary Large OBjects (binary data stored as single entity in databases)
 BLSR	Bi-Directional Line Switched Self-Healing Ring
 blud	"friend", "bro" (slang: from "blood", meaning family)
+blue pill	return to ordinary life and preserve comforting beliefs (slang: from "The Matrix" movie)
 BM-SC	Broadcast-Multicast Service Center
 BMC	Baseboard Management Controller (microprocessor for IPMI)
 BMC	Broadcast/Multicast Control (TS 25.301)
@@ -941,6 +944,7 @@ charm	automates business logic in software packages (Juju operator)
 cHDLC	Cisco High-Level Data Link Control
 CHF	Charging Function (5G function, TS 23.501, TS 32.240)
 chill	relaxed, calm, easygoing or casually hang out  (slang: used describe people, moods, situations)
+CHIP	Children’s Health Insurance Program (US government medical insurance plan)
 CHIPS	Clearing House Interbank Payments System (banking)
 CHIPS Uid	Clearing House Interbank Payments System Universal Identifier (banking)
 CHK	CHecKsum (TCP flag, 1-bit, verify integrity of segment during transmission)
@@ -990,6 +994,7 @@ CKAN	Comprehensive Knowledge Archive Network (portal for open-source data)
 CKSN	Cipher Key Sequence Number (TS 33.102)
 CL	Confidence Level (statistics)
 clack	talk, gossip, chatter, nonsense, bulls**t (slang: from sound of heels on a sidewalk)
+clap	applaud or sharp, witty response "clap back" (slang: depends on context-approval or emphasis)
 class 1	PSTN switch: Regional Center	- INTERNATIONAL - gateway, national center
 class 2	PSTN switch: Sectional Center	- NATIONAL - long-distance, between states
 class 3	PSTN switch: Primary Center	- REGIONAL - small geographical area, cities
@@ -1095,6 +1100,7 @@ cooked	completely defeated, ruined, exhausted, (slang: often used in a dramatic 
 cookies	block of HTTP data created by web server and placed on user device
 COQ	Contractor Quality (contractor responsibilities)
 CORBA	Common Object Request Broker Architecture (middleware framework developed by OMG)
+CORBA	Consolidated Omnibus Budget Reconciliation Act (US federal law for medical insurance)
 CoRE	Constrained RESTful Environments (RFC-6690, Web Linking using a link format)
 CORE	Network Core (session, connection, policy, etc. elements)
 CORESET	Control Resource Set (TS 38.211)
@@ -1500,7 +1506,7 @@ DoH	DNS over HTTPS (RFC-8484)
 DOHC	Double Overhead Camshaft (engine design with two camshafts in combustion chamber)
 DOJ	US Department of Justice (US federal department, www.justice.gov)
 DOL	Department of Labor (US federal department, www.dol.gov)
-DOM	Document Object Model (programming interface for web documents, W3C standard)
+DOM	Document Object Model (tree structure for web documents, W3C & WHATWG, dom.spec.whatwg.org)
 dope	cool, excellent or impressive (slang: praise something stylish, exciting or impressive)
 DORA	DevOps Research and Assessment
 DORA	Digital Operational Resilience Act (cybersecurity: compliance standard)
@@ -1517,7 +1523,7 @@ DPDK	Data Plane Development Kit
 DPI	Deep Packet Inspection (data processing that inspects the payload of traffic)
 dpkg	Debian Package (package manager for Debian-based Linux distributions, ".deb")
 DPMM	Dirichlet Process Mixture Models (AI: unsupervised ML model, clustering)
-DPO	Data Protection Officer (company position)
+DPO	Data Protection Officer (cybersecurity: independent advisory and oversight role)
 DPP	Daily Peak Period (telecommunication metric)
 DPSM	Data Security Posture Management (cybersecurity: protect sensitive data stored in cloud)
 DPU	Data Processing Unit     (processor: I/O, network and storage)
@@ -1536,7 +1542,7 @@ DRNC	Drift Radio Network Controller
 DRNS	Drift Radio Network Subsystem
 DRoF	Digital Radio over Fiber
 DRP	Data Record Packet
-DRP	Disaster Recovery Plan (risk management: contingency plan)
+DRP	Disaster Recovery Plan (risk management: focuses on restoring IT systems and data after disruption)
 DRU	Distributed Radio Unit (DU and RU)
 DRX	Discontinuous Reception (paging)
 DS	Data Structures (organized data: array, list, queue, tree, graph, hash, etc.)
@@ -1656,6 +1662,7 @@ EBM	Event-Based Monitoring (method of tracking and responding to specific events
 eBPF	extended Berkeley Packet Filter (kernel mechanism for network filtering and monitoring)
 EBS	Elastic Block Storage (AWS service: network-attached block storage)
 EBS	Event-Based surveillance (used to detect signs of potential public health threats)
+EBT	Electronic Benefit Transfer (debit-style card for SNAP benefits)
 Ec/Io	Downlink Carrier-To-Interference Ratio (signal quality, dB, 2G, 3G & LTE)
 Ec/No	Received Energy from CPICH per chip (Ec) over Noise Density (No)
 EC2	Elastic Compute Cloud (AWS service: compute, virtual servers)
@@ -1710,7 +1717,7 @@ EDR	Event Data Record
 EDT	US Eastern Daylight Time, UTC-4 (2nd SUN in MAR to 1st SUN in NOV)
 edu	.edu "dot edu", educational use (domain name suffix)
 EEA	EPS Encryption Algorithm
-EEA	European Economic Area
+EEA	European Economic Area (EU market consisting of 30 countries)
 EEAT	Experience, Expertise, Authoritativeness and Trust (Google's content quality and credibility indicators)
 EEC	Ethernet Equipment slave Clock
 EEG	Electro-Encephalography (medical: electrical activity of scalp)
@@ -1726,7 +1733,7 @@ EFTA	European Free Trade Association (trade organization, www.efta.int)
 eg	Latin: "exempli gratia",  English: "for example"
 EGID	Effective Group ID (POSIX GID: used for file access checks)
 EGNOS	European Geostationary Navigation Overlay Service
-EGP	Exterior Routing Protocol (RFC-904)
+EGP	Exterior Routing Protocol (routing protocol, RFC-904)
 EGPRS	E-GPRS, Enhanced General Packet Radio Service (2.75G EDGE)
 eGPU	external Graphics Processing Unit
 EHA	Ethernet Hardware Address (MAC address)
@@ -1739,9 +1746,10 @@ EIA	EPS Integrity Algorithm
 eICIC	enhanced Inter-Cell Interference Coordination
 EID	Electronic Invoicing Data (GSMA spec TD.72)
 EIDE	Enhanced Integrated Drive Electronics (hard drive interface)
-EIGRP	Enhanced Interior Gateway Routing Protocol (network layer, routing protocol, RFC-7868, AD=90/170)
+EIGRP	Enhanced Interior Gateway Routing Protocol (routing protocol, RFC-7868, AD=90/170)
+EII	Enthusiasm, Intelligence, Integrity (non-negotiable) - Warren Buffet
 eIMTA	enhanced Interference Management and Traffic Adaptation
-EIN	Employer Identification Number, aka TIN, unique IRS number for business
+EIN	Employer Identification Number (TIN type issued by IRS, identifies business entities)
 EIOPA	European Insurance and Occupational Pensions Authority
 EIP	Ethereum Improvement Proposals (ethereum.org/en/eips)
 EIR	Equipment Information Register (2G GSM, 3G UMTS, 4G LTE, database, TS 29.511)
@@ -1880,6 +1888,7 @@ ESOA	Enterprise Service Oriented Architecture
 ESP	EFI System Partition (partition on data storage device with UEFI)
 ESP	Encapsulating Security Payload (RFC-4303)
 ESPN	Entertainment and Sports Programming Network (cable TV channel)
+ESPP	Employee Stock Purchase Plan (workplace benefit for discounted company shares)
 ESQK	Emergency Services Query Key
 ESRD	Emergency Services Routing Digits
 ESRI	Environmental Systems Research Institute (US company, GIS supplier, www.esri.com)
@@ -1908,6 +1917,7 @@ EUD	End User Device
 EUDI	European Union Digital Identity (digital wallet)
 eUICC	embedded Universal Integrated Circuit Card (TS 31.101)
 EUID	Effective User ID  (POSIX UID: ID used for permission checks)
+EUID	European Unique Identifier (standardized identification number for companies operating EEA)
 EUSPA	European Union Space Programme Agency
 EUT	Equipment Under Test
 EUTRAN	Evolved UMTS Terrestrial-Radio Access Network (4G LTE Air & Access, PS only)
@@ -1935,7 +1945,7 @@ F	Fahrenheit (temperature:  F = C x 9/5 + 32,  32F freezing water, 212F boiling 
 F-link	SS7  Fully:    SSP to SSP or SCP
 f-OFDM	filtered Orthogonal Frequency Division Multiplexing
 F-TEID	Fully Qualified Tunnel Endpoint Identifier (GTP, IP address + TEID)
-F1	Formula One (FIA's highest class of motor racing)
+F1	Formula One (sports: FIA's highest class of motor racing)
 F1AP	NG-RAN; F1 application protocol (TR 38.473)
 F5	F5 Networks (US company, provides application security and solutions, www.f5.com)
 FA	Field Acceptance (acceptance testing)
@@ -2014,7 +2024,7 @@ FFT	Fast Fourier Transform (algorithm, math)
 FH	FrontHaul - transport between radio-RRU and radio-DU
 FHA	Federal Housing Administration (part of HUD, provides government-backed mortgage insurance)
 FHS	Filesystem Hierarchy Standard (directory structure and contents in Unix-like OS)
-FIA	Fédération Internationale de l'Automobile (sports: governing body for motor-sport)
+FIA	Fédération Internationale de l'Automobile (sports: governing body for automobile racing, 1904, www.fia.com))
 FIB	Fast Information Block (data burst of 256 bits)
 FIC	Fast Information Channel
 FICA	Federal Insurance Contributions Act, US federal payroll tax
@@ -2024,6 +2034,7 @@ FIDC	Federal Deposit Insurance Corporation (US federal agency)
 FIDO	Fast Identity Online (industry association for authentication standards, www.fidoalliance.org)
 FIFO	First-In, First-Out (scheduling algorithm)
 FIG	Fast Information Group
+FIM	Fédération Internationale de Motocyclisme (sports: governing body for motorcycle racing, 1904, www.fim-moto.com)
 FIN	FINish (TCP flag, 1-bit, no more data from sender, terminate connection)
 FinCEN	Financial Crimes Enforcement Network (banking: US Treasury bureau, www.fincen.gov)
 finna	going to, intending to (slang: originating from “fixing to”)
@@ -2052,7 +2063,7 @@ FM	Frequency Modulation                       (analog signal modulation techniqu
 FMC	Fixed Mobile Convergence (BBF MR-427)
 FMIF	Fixed Mobile Inter-Working Function
 FML	"f**k my life" (slang: something has gone wrong - often minor, but annoying)
-FMLA	Family and Medical Leave Act (US healthcare benefit)
+FMLA	Family and Medical Leave Act (1993 US federal law for unpaid, job-protected leave)
 FMS	Flight Management System (aviation: specialized computer system to automate in-flight tasks)
 FN	Fixed Network
 FN	Frame Number
@@ -2126,6 +2137,7 @@ FTAM	File Transfer, Access and Management
 FTC	Federal Trade Commission (US federal agency:  protects consumers and promotes fair competition, www.ftc.gov)
 ftfy	"fixed that for you"
 FTM	Frame Tunneling Mode (3GPP TS 27.001, TS 29.007)
+FTO	Flexible Time Off (leave policy for vacation, sick days or personal time)
 FTP	File Transfer Protocol (application layer, TCP, port 20-data & 21-control)
 FTR	"for the record" (slang: used to clarify, emphasize, or correct a statement)
 FTR	Full-Time Regular  (business:  employed full-time)
@@ -2400,6 +2412,7 @@ HDD	Hard Disk Drive   (data storage: type of DAS hardware, hard drive)
 HDF	High Density Fiberboard   (type of wood board, high strength, stronger than MDF)
 HDFS	Hadoop Distributed File System (fault-tolerant data storage file system)
 HDHP	High Deductible Health Plan (US medical insurance plan)
+HDHP	High-Deductible Health Plan (US medical insurance plan)
 HDL	High-Density Lipoprotein     (good cholesterol, 60-80 mg/dL, removes cholesterol from arteries)
 HDLC	High-Level Data Link Control (ISO/IEC 13239:2002, OSI layer 2: data link)
 HDMI	High-Definition Multimedia Interface (digital interface for high-quality audio & video)
@@ -2837,8 +2850,7 @@ ISG	ETSI Industry Specification Group
 ISI	Inter Symbol Interference
 ISI	Inter-System Interface
 iSIM	integrated Subscriber Identity Module
-ISIM	IP Multimedia Services Identity Module (TS 31.103)
-ISIS	Intermediate System to Intermediate System (routing area systems)
+ISIM	IP Multimedia Services Identity Module (application on UICC, TS 31.101)
 ISL	Inter-Satellite Link (NTN, base station in satellites, HAPS to HAPS)
 ISLAM	isoEthernet, Integrated Services Local Area Network (IEEE 802.9)
 ISM	Industrial, Scientific and Medical
@@ -2876,6 +2888,7 @@ IT	Information Technology (information: create, process, store, retrieve and tra
 ITAM	IT Asset Management (ITIL activity)
 ITAR	International Traffic in Arms Regulations (US State Department regulations for export of military items)
 ITIL	Information Technology Infrastructure Library (IT practices, www.axelos.com)
+ITIN	Individual Taxpayer Identification Number (TIN type issued by IRS, individuals not eligible for SSN)
 ITL	Information Technology Laboratory (NIST research labs, www.nist.gov/itl)
 ITRF	International Terrestrial Reference Frame (data using ITRS procedures)
 ITRI	Industrial Technology Research Institute, Taiwan, non-profit RTO
@@ -3207,9 +3220,9 @@ LTC	Leave Travel Concession (travel expense)
 Ltd.	"Limited", business with limited shareholder liability
 LTE	Long Term Evolution (4G LTE, OFDMA & SC-FDMA)  E-UTRAN + EPC + IMS
 LTE-A	Long Term Evolution-Advanced (4G LTE)
-LTE-LAA	Long Term Evolution Licensed Assisted Access
+LTE-LAA	Long Term Evolution-Licensed Assisted Access
 LTE-M	LTE for Machine-type Communications, 2nd generation chips built for IoT
-LTE-U	LTE Unlicensed
+LTE-U	LTE-Unlicensed
 LTEP	LibTorrent Extension Protocol (BitTorrent extension protocols, BEP-10)
 LTFS	Linear Tape File System (archival storage on magnetic tape)
 LTM	Local Traffic Balancer (load balancer)
@@ -3491,6 +3504,7 @@ MOS	Mean Opinion Score (metric: overall quality of a stimulus or system, www.itu
 MOS	Metal-Oxide-Semiconductor (layered structure used in electronics, i.e. wafer, chip)
 MOSFET	Metal Oxide Semiconductor Field-Effect Transistor (used to switch and amplify signal)
 MOSI	Master Out, Slave In (SPI wire, carries data from master to slave)
+motoGP	Grand Prix motorcycle racing (sports: FIM's highest class of motorcycle racing)
 MoU	Memorandum of Understanding (agreement: formal agreement of collaboration)
 mov	QuickTime Movie (media file extension)
 MP	MP, MPPP, MLPPP: Multilink Point-to-Point Protocol (RFC-1990)
@@ -3694,6 +3708,7 @@ NBP	Network Boot Program
 NCC	National Coordinating Center for Telecommunications
 NCCoE	National Cybersecurity Center of Excellence (NIST led collaborative hub)
 NCGI	New Radio Cell Global Identity
+NCH	NCH Software (Australian software company, www.nchsoftware.com)
 Nchf	5G Service-Based Interface exhibited by CHF
 NCI	New Radio Cell Identity
 NCIS	Network Controlled Interactive Service
@@ -3808,6 +3823,7 @@ NKVD	Naródnyy Komissariát Vnútrennikh Del (Soviet interior ministry, 1934-194
 nLoS	near-Line of Sight (tranmission by reflection or diffraction)
 NLoS	Non-Line of Sight  (tranmission by penetration)
 NLP	Natural Language Processing (AI: text/speech model)
+NLS	Nürburgring Langstrecken-Serie (sports: motorsport endurance racing series)
 NLSP	Network Layer Security Protocol (ISO/IEC 11577)
 NLTK	Natural Language Tool-kit
 Nmap	Network Mapper (cybersecurity: open-source network scanning tool)
@@ -4158,7 +4174,7 @@ OSM	Open Source Management and Orchestration (MANO)
 OSOC	Universal Service Ordering Code
 OSP	Open Stack Platform
 OSP	Outside Plant (communications equipment between MDF and end user)
-OSPF	Open Shortest Path First (network layer, interior gateway routing, link state, RFC-2328, AD=110)
+OSPF	Open Shortest Path First (routing protocol, interior gateway routing, link state, RFC-2328, AD=110)
 OSS	Open Source Software (licensed software that is free to use, study, modify and distribute)
 OSS	Operation and Support Systems (systems to manage telecommunications networks)
 OSTP	Office of Science and Technology Policy (US executive council for science and technology)
@@ -4542,9 +4558,11 @@ PTCRB	PCS Type Certification Review Board
 PTE	Path Terminating Element
 PTI	Procedure Transaction Id
 PTI	Public Technical Identifiers (ICANN affiliate for IANA functions, pti.icann.org)
+PTIN	Preparer Taxpayer Identification Number (TIN type issued by IRS, paid tax return preparer)
 PTK	Pairwise Transient Key (IEEE 802.11i, RFC-3748)
 PTM	Point to Multi-Point, aka PMP (broadcast communication)
 PTMSI	Packet-Temporary Mobile Subscriber Identity (TS 23.003, GPRS and UMTS networks)
+PTO	Paid Time Off (leave policy for vacation, sick days or personal time)
 PTP	Picture Transfer Protocol (ISO 15740, ex: webcam, scanner)
 PTP	Precision Time Protocol (UDP, IEEE 1588, port 319-event & 320-general)
 PTR	Pointer Record (DNS record type: reverse DNS lookup, IP address back to domain)
@@ -4564,7 +4582,7 @@ PVC	Poly-Vinyl Chloride (type of plastic)
 PVFS	Parallel Virtual File System
 PVG	PTCRB Validation Group
 PVN	Private Virtual Network (TR 22.821, 5G LAN)
-PVST	Per-VLAN Spanning Tree
+PVST	Per-VLAN Spanning Tree (routing protocol)
 PVST+	Per-VLAN Spanning Tree Plus (Cisco: enhancement to STP routing protocol, IEEE 802.1D)
 PVTP	Per-VLAN Trunking Protocol (routing protocol)
 PWB	Printed Wiring Board (flat laminate board with etched wiring.  aka PCB)
@@ -4611,6 +4629,7 @@ QWERTY	standard layout on English-language typewriters and keyboards
 QZSS	Quasi-Zenith Satellite System (Japanese GPS)
 R	high-level programming language for statistical computing and visualization (1993, www.r-project.org)
 R&D	Research and Development
+R-UIM	Removable User Identity Module (SIM for CDMA)
 R2	R2 Score (statistics: evaluation metric, higher is better)
 r2	r^2, R-squared or coefficient of determination (statistics: evaluation metric)
 R2	Register Type 2 (MFC standard from 60s)
@@ -4699,6 +4718,7 @@ RE	Resource Element, radio: each element in resource grid
 RE	Routing Entities
 REC	Radio Equipment Control
 record		data type, user-defined:  group of related fields
+red pill	accept the truth, even if it radically changes your worldview (slang: from "The Matrix" movie)
 RedHat	Linux distribution and enterprise solution developed by RedHat/IBM
 RedShift	Amazon big data analytics & data warehouse on cloud (AWS service)
 reduce	shuffle, sort, reduce (big data processing concept)
@@ -4757,11 +4777,11 @@ RIM	Remote Interference Mitigation
 RINGS	Resilient and Intelligent NextG Systems
 RIP	"Rest in Peace" (slang: failed, ruined or beyond repair; used humorously or dramatically)
 RIP	Request in Progress
-RIP	Routing Information Protocol (UDP, Layer 5, hop counts, RFC-1058 & 1723, port 520, AD=120)
+RIP	Routing Information Protocol (routing protocol, UDP, Layer 5, hop counts, RFC-1058 & 1723, port 520, AD=120)
 RIPE NCC  Réseaux IP Européens Network Coordination Centre (RIR forEurope, Middle East, parts of Central Asia, www.ripe.net)
 RIPEMD	RIPE Message Digest (hash function, algorithm, less popular than SHA)
-RIPv1	Routing Information Protocol version 1 (hop counts, classful,  does not support VLSM/CIDR)
-RIPv2	Routing Information Protocol version 2 (hop counts, classless, does supports VLSM/CIDR)
+RIPv1	Routing Information Protocol version 1 (routing protocol, hop counts, classful,  does not support VLSM/CIDR)
+RIPv2	Routing Information Protocol version 2 (routing protocol, hop counts, classless, does supports VLSM/CIDR)
 RIR	Regional Internet Registry (RFC-7020, IANA nonprofit for IP resources, NRO:  ARIN, RIPE NCC, APNIC, LACNIC, and AFRINIC, aso.icann.org)
 RISC	Reduced Instruction Set Computer (ISA classification for processor architecture)
 RIT	Radio Interface Technologies
@@ -5161,7 +5181,7 @@ sh	Bourne Shell (CLI used in UNIX-like OS, by Stephen Bourne, 1977)
 SHA-1	Secure Hash Algorithm-1    (RFC-4634, 160-bit hash function, algorithm, 1995, compromised)
 SHA-256	Secure Hash Algorithm-256  (RFC-6235, 256-bit hash function, algorithm, 2001, secure)
 SHA-512	Secure Hash Algorithm-512  (RFC-6235, 512-bit hash function, algorithm, 2001, secure)
-shade	"shade" or "throwing shade" (slang: subtle, indirect insult delivered via sly comment rather than direct attack)
+shade	"shade" or "throw shade" (slang: subtle, indirect insult delivered via sly comment rather than direct attack)
 SHCCH	Shared Channel Control Channel
 SHCH	Shared Channel
 shell	command interpreter that processes user input
@@ -5272,6 +5292,7 @@ SN	Sequence Number
 SN	Subscriber Number
 SNA	Systems Network Architecture (communication architecture developed by IBM in 1974)
 SNAP	Sub-Network Access Protocol
+SNAP	Supplemental Nutrition Assistance Program (US federal program for low-income people)
 SNAT	Secure Network Address Translation (RFC-2663, NAT implementation with security features)
 SNDC	SubNetwork Dependent Convergence (TS 23.060)
 SNDCP	SubNetwork Dependent Convergence Protocol (TS 44.065)
@@ -5427,7 +5448,7 @@ SSM	Subscriber Services Module
 SSM	Synchronization Status Message
 SSMB	Steady-State Microbunching (produce coherent radiation from electron beams, used in EUVL)
 SSMS	Microsoft SQL Server Management Studio
-SSN	Social Security Number (US, SPII data, personal identification, XXX-XX-XXXX format)
+SSN	Social Security Number (TIN type issues by SSA.  XXX-XX-XXXX format)
 SSO	Standards Setting Organization
 SSO	Sun-Synchronous Orbit (satellite orbit)
 SSO 	Single Sign-On (authentication: allows user to log in with a single ID)
@@ -5556,6 +5577,7 @@ TAI	Tracking Area Identity (MCC+MNC+TAC)
 TAM	Total Addressable Market (business term)
 TAM	Traffic Anchoring Mode
 tan	tangent   = opposite/adjacent    (trigonometric  function, right-angled triangle)
+TANF	Temporary Assistance for Needy Families (US federally funded assistance program)
 tanh	hyperbolic tangent = sinh(x)/cosh(x)  (hyperbolic function, defined using hyperbola)
 Tanh	hyperbolic tangent function 	(AI: activation function in NN, introduces non-linearity)
 TAP	Transferred Account Procedure (GSMA spec TD.57)
@@ -5656,7 +5678,7 @@ TIFU	"today i f**ked up" (slang: personal mistake or embarrassing moment)
 TIL	"today i learned" (slang: recently learned something interesting or surprising)
 time		data type, primitive:     temporal values (12:30:45)
 TIME	Timestamp (UDP option, two 4-byte unsigned timestamp fields)
-TIN	Taxpayer Identification Number, aka TIN, unique IRS number for business
+TIN	Taxpayer Identification Number (identifies any taxpayer in US.  IRS issues EIN, ITIN, ATIN, PTIN.  SSA issues SSN)
 TIP	Telecom Infra Project (organization for 2G/3G/4G/5G OpenRAN)
 TIP	Threat Intelligence Platform (cybersecurity: application that collects and analyzes threat intelligence)
 TIRKS	Trunks Integrated Record Keeping System (inventory and control for telephone network circuits)
@@ -5851,7 +5873,7 @@ UHF	Ultra High Frequency	300 MHz -   3 GHz, radio, TV, mobile
 UHR	Ultra-High Reliability
 UI	User Interface
 UIA	UMTS Integrity Algorithm (TS 33.102)
-UICC	Universal Integrated Circuit Card (TS 31.101)
+UICC	Universal Integrated Circuit Card (physical smart card in MS and UE, TS 31.101)
 UID	User Identifier    (POSIX numeric identifier)
 UIFN	Universal International Freephone Number
 UK	United Kingdom (Great Britain and Northern Ireland)
@@ -5894,7 +5916,6 @@ UQI	Universal Quality Index (obsolete, now known as SSIM)
 UR	Ultra Reliable
 URA	UTRAN Routing Area (LA --> many RA --> many URA)
 URC	Ultra-Reliable Communication
-URG	URGent
 URG	URGent (TCP flag, 1-bit, packet should be prioritized)
 URI	Uniform Resource Identifier (uniquely identifies resource on internet, RFC-3986)
 URL	Uniform Resource Locator (specifies location of resource, protocol + domain name + path, RFC-6270)
@@ -5973,6 +5994,7 @@ VAS	Value Added Service
 VASP	Value Added Service Provider
 VASP	Virtual Asset Service Provider (banking: business that exchanges, transfers or issues cryptocurrencies)
 VAST	Visual, Agile, and Simple Threat (cybersecurity: threat modeling framework)
+VAT	Value Added Tax (EU goods and services consumption tax)
 VAX	Virtual Address eXtension
 VB	Visual Basic (object-oriented programming language by MicroSoft, 2001, learn.microsoft.com/en-us/dotnet/visual-basic)
 VBA	Visual Basic for Applications (MicroSoft Excel automation tool)
@@ -6240,8 +6262,8 @@ x-Haul	fronthaul, backhaul and mid-haul combined (5G concept)
 X.25	ITU packet-switching protocol for WAN (published in 1976)
 X.509	public key certificate format (cryptography, www.itu.int/rec/T-REC-X.509)
 X11	X Window System (windowing system for bitmap displays, www.x.org)
-xA26	acronym file by AsimIslam, updated 20261119
 XaaS	Anything as a Service (cloud concept)
+xAI26	acrxonym fixle bxy AsixmIslxam updxated 2026x13x03
 XAML	Extensible Application Markup Language (XML-based language developed by Microsoft)
 Xbox	Microsoft gaming console (port 3074)
 XCAP	XML Configuration Access Protocol (RFC-4825)
