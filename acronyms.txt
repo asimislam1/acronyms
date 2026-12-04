@@ -176,9 +176,9 @@ AAISM	Advanced in AI Security Management (cybersecurity: certification by ISACA)
 AAL	ATM Adaptation Layer
 AAL2	ATM Adaptation Layer type 2
 AAL5	ATM Adaptation Layer type 5
-AAMC	Association of American Medical Colleges (non-profit academic organization , www.aamc.org)
+AAMC	Association of American Medical Colleges (nonprofit academic organization , www.aamc.org)
 AAN	Aerial Access Network, with IAL:  VSAT - SL - IAL - FL - gateway - CN/PDN
-AARP	American Association of Retired Persons (US, non-profit for over-50 Americans, www.aarp.org)
+AARP	American Association of Retired Persons (US, nonprofit for over-50 Americans, www.aarp.org)
 AAU	Active Antenna Unit
 AAVE	African American Vernacular English (slang terms from Black communities, music and media)
 ABA	American Banking Association, or RTN, 9-digits (banking)
@@ -206,7 +206,7 @@ Access	Network Access (radio access elements: air/antenna-RU-DU-CU-RIC)
 ACD	Automatic Call Distribution (software/hardware directing 911 calls)
 ACDC	Application specific Congestion control for Data Communication (TS 22.011)
 ACH	Automatic Clearing House, NACHA network (banking: used to transfer funds electronically)
-ACIA	5G Alliance for Connected Industries and Automation (non-profit for 5G adoption, www.5G-acia.org)
+ACIA	5G Alliance for Connected Industries and Automation (nonprofit for 5G adoption, www.5G-acia.org)
 ACID	Atomicity, Consistency, Isolation, Durability (database concept)
 ACK	ACKnowledge			  6 0x06 (ASCII/ISO 1745 control character)
 ACK	ACKnowledgement (TCP flag, 1-bit, confirms packet successful received)
@@ -439,7 +439,7 @@ ASD	Autism Spectrum Disorder (medical: neuro-developmental disorder)
 ASE	Application Service Element
 ASE	Area Spectral Efficiency (average information rates/Hz/unit area by base station)
 asf	Advanced Systems Format (media file extension)
-ASF	Apache Software Foundation (non-profit organization for open-source projects, www.apache.org)
+ASF	Apache Software Foundation (nonprofit organization for open-source projects, www.apache.org)
 ASI	Superintelligence Artificial Intelligence (AI beyond human capability)
 ASIC	Application Specific Integrated Circuit
 ASK	Amplitude Shift Keying                     (digital signal modulation technique)
@@ -748,7 +748,7 @@ CAI	Charge Advice Information (TS 22.024)
 CAiBP	Chartered AI Business Professional (certification, ARTiBA AI transformation, ethics & governance)
 CAICT	China Academy of Information and Communications Technology
 CAiEP	Chartered AI Engineering Professional (certification, ARTiBA AI technical specialist)
-CAIS	Center for AI Safety (AI: non-profit focused on reducing AI risks)
+CAIS	Center for AI Safety (AI: nonprofit focused on reducing AI risks, safe.ai)
 CAISI	Center for AI Standards and Innovation (NIST department for evaluating commercial AI systems)
 CAL	Cloud Abstraction Layer
 CALEA	Communications Assistance for Law Enforcement Act (1994, US "Digital Telephony Act")
@@ -850,7 +850,7 @@ CCS	Common Channel Signaling
 CCS	Converged Charging System
 CCS	Cross-Carrier Scheduled
 CCS7	Common Channel Signaling System 7
-CCSA	China Communications Standards Association, China (standards organization)
+CCSA	China Communications Standards Association (China standards organization, www.ccsa.org.cn)
 CCSAS	Certified Cybersecurity Attack Specialist (cybersecurity: certification)
 CCSP	Certified Cloud Security Professional (cybersecurity: certification by ISC2)
 CCTA	Central Computer and Telecommunications Agency (UK government agency)
@@ -1078,7 +1078,7 @@ Cognito	authentication, authorization and directory service for apps and APIs (A
 COGS	Cost of Goods Sold (accounting)
 COLA	Cost of Living Adjustment (US, annual increase to certain benefits.  Based on CPI)
 COLI	Connected Line Identity
-com	.com, "dot com", commercial entity, now unrestricted (domain name suffix)
+com	.com, "dot com", commercial entity, now unrestricted (domain name suffix assigned by IANA)
 com	command file extension, similar to ".exe".  text file with commands for OS
 COM	Component Object Model (Microsoft programming language-neutral interface, 2021)
 COMAC	Converged Multi-Access and Core
@@ -1086,7 +1086,7 @@ COMINT	Communications Intelligence (from intercepting communication)
 COMINT	Communications Systems (SIGINT, focused on human communications, e.g. phone, online)
 COMMAND.COM	default command-line interpreter for MS-DOS and Windows
 CoMP	Coordinated Multipoint (3GPP Release 11)
-CompTIA	Computing Technology Industry Association (non-profit IT organization, www.comptia.org)
+CompTIA	Computing Technology Industry Association (nonprofit IT organization, www.comptia.org)
 COMSAT	Communications Satellite Corporation
 COMU	Communications Unit
 conda	open-source, cross-platform package and environment manager (Anaconda distribution)
@@ -1177,7 +1177,7 @@ CRUSH	Consistent, Replicated, Unique, Scalable Hashing (data storage algorithm)
 CS	Circuit Switched, 2G GSM: voice, SMS
 CS-CN	Circuit Switched Core Networks
 CS/PS	Circuit Switched/Packet Switched, 2G/3G: CS-voice + PS-data + SMS
-CSA	Cloud Security Alliance (standards and certification organization for Cloud and AI)
+CSA	Cloud Security Alliance (standards and certification organization for Cloud and AI, www.cloudsecurityalliance.org)
 CSAM	Child Sexual Abuse Material (any content depicting sexual abuse or exploitation of a minor)
 CSAT	Customer Satisfaction Score (survey methodology)
 CSC	Card Security Code         (3-4 digits code on credit/debit cards, aka CCV,CID,CSC,CVC,CVD,CVV)
@@ -1240,7 +1240,7 @@ CTF	Charging Trigger Function
 CTF	Cyber Threat Framework (cybersecurity:  US government cybersecurity framework)
 CTI	Centre for Testing and Interoperability (ETSI)
 CTI	Cyber Threat Intelligence (cybersecurity: motives, tactics, techniques and procedures)
-CTIA	Cellular Telecommunications and Internet Association
+CTIA	Cellular Telecommunications and Internet Association (US trade association, www.ctia.org)
 CTIO	Chief Technology Information Officer (executive position)
 CTO	Chief Technology Officer (executive position)
 CTR	Counter (cipher mode)
@@ -1681,7 +1681,7 @@ ECG	or EKG, Electrocardiogram (medical: electrical activity of heart)
 ECGI	E-UTRAN Cell Global Identifier (MCC+MNC+ENB-ID+CELLID)
 Echo	smart speakers by Amazon
 ECI	E-UTRAN Cell Identifier (ENB-ID+CELLID)
-ECIA	Electronic Components Industry Association
+ECIA	Electronic Components Industry Association (US trade association, www.ecianow.org)
 ECIES	Elliptic Curve Integrated Encryption Scheme
 ECLAT	Equivalence Class Clustering and bottom-up Lattice Traversal (AI: unsupervised ML model, clustering)
 ECM	EPS Connection Management
@@ -1715,14 +1715,14 @@ EDR	Endpoint Detection and Response (cybersecurity: tool that monitors and block
 EDR	Enhanced Data Rate (Bluetooth)
 EDR	Event Data Record
 EDT	US Eastern Daylight Time, UTC-4 (2nd SUN in MAR to 1st SUN in NOV)
-edu	.edu "dot edu", educational use (domain name suffix)
+edu	.edu "dot edu", educational use (domain name suffix assigned by IANA)
 EEA	EPS Encryption Algorithm
 EEA	European Economic Area (EU market consisting of 30 countries)
 EEAT	Experience, Expertise, Authoritativeness and Trust (Google's content quality and credibility indicators)
 EEC	Ethernet Equipment slave Clock
 EEG	Electro-Encephalography (medical: electrical activity of scalp)
 EEPROM	Electrically Erasable Programmable Read-Only Memory (non-volatile, reprogrammable memory)
-EFF	Electronic Frontier Foundation (non-profit digital rights group, www.eff.org)
+EFF	Electronic Frontier Foundation (nonprofit digital rights group, www.eff.org)
 EFI	Extensible Firmware Interface (firmware standard that initializes hardware and loads OS, see also "UEFI")
 EFM	Ethernet in the First Mile
 EFR	Enhanced Full Rate (speech coding standard for GSM)
@@ -2125,8 +2125,8 @@ FS	Financial Services
 FSA	Finite State Automaton (aka "FSM")
 FSA	Flexible Spending Accounts (US healthcare benefit)
 FSB	Federal Security Service (Russian security agency, 1995-present)
-FSF	Free Software Foundation (non-profit supporting free software, www.fsf.org)
-FSG	Free Standards Group (non-profit consortium for open-source & free software, 2000-2007)
+FSF	Free Software Foundation (nonprofit supporting free software, www.fsf.org)
+FSG	Free Standards Group (obsolete 2000-2007, merged into Linux Foundation)
 FSK	Frequency Shift Keying                     (digital signal modulation technique)
 FSM	Finite State Machine (computation model, simulates sequential logic)
 FSM	Forward Short Message
@@ -2266,7 +2266,7 @@ GMA	Generic Multi-Access
 GMAC	Galois Message Authentication Code (cipher mode)
 GMAC	Gigabit Ethernet Media Access Control
 GmbH	"Gesellschaft mit beschränkter Haftung" (Germany: any limited liability company)
-GMDSS	Global Maritime Distress Safety System (developed by IMO)
+GMDSS	Global Maritime Distress Safety System (maritime communication, navigation and distress alerting system, SOLAS-mandated)
 GMK	Group Master Key (IEEE 802.11i, RFC-3748)
 GML	Geography Markup Language (OGC defined XML grammar for GIS)
 GMLC	Gateway Mobile Location Center (TS 29.515)
@@ -2293,7 +2293,7 @@ GOES	Geostationary Operational Environmental Satellite (NOAA satellites)
 googol		number equal to 1 x 10^100
 GOP	"Grand Old Party", nickname for RNC    (US political party, Republican Party, www.gop.com)
 GoS	Grade of Service
-gov	.gov "dot gov", US governmental use (domain name suffix)
+gov	.gov "dot gov", US governmental use (domain name suffix assigned by IANA)
 GPEN	GIAC Penetration Tester (cybersecurity: GIAC certification)
 GPGPU	General Purpose computing on Graphics Processing Unit (perform CPU computations on GPUs)
 GPIO	General Purpose Input/Output
@@ -2564,7 +2564,7 @@ IARU	International Amateur Radio Union (www.iaru.org)
 IAS	Internet Authentication Service
 IASB	International Accounting Standards Board (develops and issues IFRS standards, , www.ifrs.org)
 IAST	Interactive Application Security Testing (cybersecurity: SAST and DAST testing, hybrid)
-IATA	International Air Transport Association (aviation standards)
+IATA	International Air Transport Association (global trade association, www.iata.org)
 IBAN	International Bank Account Number, 34-digits (banking)
 IBCF	Interconnection Border Control Functions (IMS, TS 29.238)
 IBFD	In-Band Full Duplex
@@ -2579,8 +2579,8 @@ IBU	Integrated Business Unit
 IC	Identification Code (ITU-T E.164)
 IC	Integrated Circuit (microchip, or simple "chip")
 ICA	Independent Component Analysis (AI: unsupervised ML model, clustering)
-ICANN	Internet Corporation for Assigned Names and Numbers (non-profit, RIR and internet operations, www.icann.org)
-ICAO	International Civil Aviation Organization (aviation: UN standards agency for aviation)
+ICANN	Internet Corporation for Assigned Names and Numbers (nonprofit, RIR and internet operations, www.icann.org)
+ICAO	International Civil Aviation Organization (aviation: UN standards agency for aviation, www.icao.int)
 ICAT	Internet Categorization of Attacks Toolkit (now called "NVD")
 ICB	"I can't believe" (slang: express disbelief)
 ICCID	Integrated Circuit Card Identifier (SIM serial number, ITU E.118)
@@ -2604,7 +2604,7 @@ ICMPv6	Internet Control Message Protocol for IPv6 (network layer, network diagno
 ICMSaR	International Convention on Maritime Search and Rescue
 ICNIRP	International Commission on Non-Ionizing Radiation Protection
 ICP	Interoperability Compliance Program (WBA guidelines)
-ICPO	International Criminal Police Organization (commonly called "INTERPOL")
+ICPO	International Criminal Police Organization (aka "INTERPOL", www.interpol.int)
 ICR	Intelligent Character Recognition (handwriting recognition)
 ICS	IMS Centralized Services (voice service continuity with CS domain, TS 23.292)
 ICS	Industrial Control Systems
@@ -2691,13 +2691,13 @@ IMGI	International Mobile Group Identity
 IMHO	"in my honest opinion" (slang: politely express a personal viewpoint)
 IMINT	Imagery Intelligence (from satellite imagery or aerial photography)
 IMO	"in my opinion" (slang: express a personal viewpoint)
-IMO	International Maritime Organization (UN agency)
+IMO	International Maritime Organization (UN agency, www.imo.org)
 imperial system		mile, yard, foot, inch, ounce, pound, gallon, pint, quart
 IMPI	IP Multimedia Private Identity
 IMPU	IP Multimedia Public Identity
 IMS	IP Multimedia Subsystem (TS 23.228)
 IMSI	International Mobile Subscriber Identity MCC+MNC+MSIN (ITU-T E.212, TS 23.003)
-IMSO	International Mobile Satellite Organization
+IMSO	International Mobile Satellite Organization (maritime safety, GMDSS and LRIT, imso.org)
 IMT	International Mobile Telecommunications (ITU requirements)
 IMT-2000	ITU requirements for 3G mobile networks
 IMT-2020	ITU requirements for 5G mobile networks
@@ -2721,7 +2721,7 @@ INGO	International Non-Governmental Organization
 ini	Windows initialization configuration file (file extension)
 INIRC	International NIR Committee
 INL	Inter Node Link
-INMARSAT	International Maritime Satellite Organization
+INMARSAT	International Maritime Satellite Organization (satellite communications network by IMO, www.inmarsat.com)
 InP	Infrastructure Provider
 INS	Inertial Navigation Systems (system providing an object's position, orientation and velocity)
 int		data type, primitive:     integers, whole numbers (42, -7)
@@ -2739,13 +2739,13 @@ interface WiMax		R5	CSN and NSP	- control and bearer, inter-networking
 interface WiMax		R6	BS and ASN-GW	- control and bearer
 interface WiMax		R7	BS and ASN-GW	- AAA, policy
 interface WiMax		R8	BS to BS	- control and beare r for hand-over
-INTERPOL	International Criminal Police Organization ("ICPO")
+INTERPOL	International Criminal Police Organization (aka "ICPO", www.interpol.int)
 interrupt	exception generated by hardware
 IO	Input/Output, typically written as "I/O"
 IO.SYS	system file, contains DOS device drivers and DOS start-up program
 IoC	Indicators of Compromise (cybersecurity: evidence of breach, attack, compromise)
 IoE	Internet of Everything
-IOGP	International Association of Oil & Gas Producers
+IOGP	International Association of Oil & Gas Producers (global association, www.iogp.org)
 IOPS	input/output operations per second (storage devices performance measurement)
 IOPS	Isolated Operation for Public Safety
 iOS	Apple's mobile Operating System (formerly "iPhone Operating System")
@@ -2818,7 +2818,7 @@ IRL	"in real life" (slang: off-line events, happening outside the digital world)
 IRM	Insider Risk Management (cybersecurity: framework)
 IRP	Incident Response Plan (cybersecurity: plan to detect, contain, and resolve different attack types)
 IRP	Integration Reference Point (TR 32.828)
-IRPA	International Radiation Protection Association
+IRPA	International Radiation Protection Association (global organization, www.irpa.net)
 IRR	Internal Rate of Return (business metric)
 IRS	Inertial Reference System (aviation: inertial navigation without external signals)
 IRS	Internal Revenue Service (US tax agency, www.irs.gov)
@@ -2840,13 +2840,13 @@ ISACC	ICT Standards Advisory Council of Canada
 ISAKMP	Internet Security Association and Key Management Protocol (UDP, RFC-2408, port 500, aka IKE)
 ISBN	International Standard Book Number (unique numeric identifier for each edition and format of book)
 ISC	CSCF and AS, or between CSCF and MRB		IMS interface
-ISC	Internet Systems Consortium, Inc. (non-profit, develops core Internet software, www.isc.org)
-ISC2	International Information System Security Certification Consortium (cybersecurity: non-profit organization, www.isc2.org)
+ISC	Internet Systems Consortium, Inc. (nonprofit, develops core Internet software, www.isc.org)
+ISC2	International Information System Security Certification Consortium (cybersecurity: nonprofit organization, www.isc2.org)
 ISDN	Integrated Services Digital Network (SS7, ITU-T Q.931 & Q.76x series)
 ISDN-UP	Integrated Services Digital Network-User Part (SS7, ITU-T Q.76x series)
 ISED	Innovation, Science and Economic Development Canada
 ISF	Inter-Working Selection Function
-ISG	ETSI Industry Specification Group
+ISG	Industry Specification Group (ETSI working group that develops specifications, www.etsi.org/learn/industry-specification-groups)
 ISI	Inter Symbol Interference
 ISI	Inter-System Interface
 iSIM	integrated Subscriber Identity Module
@@ -2869,11 +2869,11 @@ ISO-9000	International Standard 9000 (requirements for Quality Management and Qu
 ISO-9001	International Standard 9001 (requirements for Quality Management System, www.asq.org/quality-resources/iso-9001)
 ISO/IEC 27001	International Organization for Standardization/International Electrotechnical Commission (cybersecurity:  framework, www.iso.org/standard/27001)
 ISO20022	Electronic Data Interchange in Financial Services (ISO standard)
-ISOC	Internet Society (non-profit organization for open and safe internet, www.internetsociety.org)
+ISOC	Internet Society (nonprofit organization for open and safe internet, www.internetsociety.org)
 ISP	Internet Service Provider
 ISPC	International Signaling Point Codes (ITU-T Q.708)
 ISR	Idle mode Signaling Reduction
-ISRG	Internet Security Research Group (non-profit, internet security corporation, www.isrg.org)
+ISRG	Internet Security Research Group (nonprofit, internet security corporation, www.isrg.org)
 ISRP	Inter-System Routing Policies (traffic distribution and routing rules)
 ISS	Integrated Security Systems (systems and strategies to protect people and infrastructure)
 ISSAP	Information Systems Security Architecture Professional (cybersecurity: certification by ISC2)
@@ -2891,7 +2891,7 @@ ITIL	Information Technology Infrastructure Library (IT practices, www.axelos.com
 ITIN	Individual Taxpayer Identification Number (TIN type issued by IRS, individuals not eligible for SSN)
 ITL	Information Technology Laboratory (NIST research labs, www.nist.gov/itl)
 ITRF	International Terrestrial Reference Frame (data using ITRS procedures)
-ITRI	Industrial Technology Research Institute, Taiwan, non-profit RTO
+ITRI	Industrial Technology Research Institute (Taiwan RTO, incubated TSMC and UMC, www.itri.org.tw)
 ITRS	International Terrestrial Reference System (Earth surface measurement procedures)
 ITS	Intelligent Transport Systems (ex: V2X, P2N, etc.)
 ITS-G5	European V2X standard (similar to IEEE 802.11p, V2X)
@@ -3015,6 +3015,7 @@ KMZ	compressed KML file (GIS: Google Earth zipped KML file)
 KNIME	Konstanz Information Miner
 KNN	k-Nearest Neighbors (AI: supervised ML model)
 knowledge	organized understanding derived from information (DIKW)
+KOS	Knowledge Organization Systems
 kPa	pressure in "kilo-Pascal"	1 kPa = 1000 Pa		engineering, HVAC, tires
 KPI	Key Performance Indicators (metrics)
 KQI	Key Quality Indicators
@@ -3116,7 +3117,7 @@ LEO	Low Earth Orbit satellites (160 km to 2,000 km orbit)
 LEOSAR	Low Earth Orbiting Search and Rescue
 LEP	Limited English Proficiency (area requiring multi-language alerts)
 LF	Line Feed			 10 0x0A (ASCII/ISO 1745 control character)
-LF	Linux Foundation (non-profit organization for Linux development, www.linuxfoundation.org)
+LF	Linux Foundation (nonprofit organization for Linux development, www.linuxfoundation.org)
 LF	Low Frequency		 30 kHz - 300 kHz, radio
 LFA	Loop-Free Alternate (RFC-7761)
 LFA	Loop-Free Alternate (routing, RFC-7490)
@@ -3137,7 +3138,7 @@ LiFi	"Light Fidelity", IEEE 802.15.7, data via light signals and LED bulbs
 LIFO	Last-In, First-Out (scheduling algorithm)
 Linux	UNIX-like computer operating systems, but without any UNIX code (Linus Torvalds, 1991)
 LIPA	Local IP Access
-LIR	Local Internet Registry (manage IP address allocated by RIR, usually ISPs)
+LIR	Local Internet Registry (manage IP address allocated by RIR, usually ISPs, aso.icann.org)
 LISP	Locator/Identifier Separation Protocol (RFC-6830)
 list		data type, composite:     ordered collection of elements, often same type ([1, 2, 3])
 lit	exciting, fun, amazing (slang: describe parties, music, outfits or any high-energy vibe)
@@ -3203,6 +3204,8 @@ LR	Linear Regression (AI: supervised ML model)
 LR	Location Registration
 LR	Logistic Regression (AI: supervised ML model)
 LRF	Location Resource Function
+LRIT	Long-Range Identification and Tracking of Ships
+LRIT	Long-Range Identification and Tracking of Ships (SOLAS-mandated system)
 LS	Location Service
 LSA	Link State Advertisement (data packet used by routers to share network topology information)
 LSAT	Law School Admission Test (US, law school admissions test)
@@ -3379,7 +3382,7 @@ MEPM	Multi-Access Edge Computing Platform Manager
 MER	Message Error Rate
 MERS	Middle East Respiratory Syndrome (medical: viral infection)
 method 		code that is associated with a class or object in OOP, all methods are functions
-METR	Model Evaluation & Threat Research (AI: nonprofit that scientifically measures threats from AI systems)
+METR	Model Evaluation & Threat Research (AI: nonprofit that scientifically measures threats from AI systems, metr.org)
 metric system		meter, kilogram, liter  (aka "SI" International System of Units)
 MEX	MATLAB executable (provides interface with C, C++ or Fortran functions)
 MExE	Mobile station Execution Environment
@@ -3419,8 +3422,8 @@ midhaul		transport network between radio-DU and radio-CU
 midi	Musical Instrument Digital Interface (media file extension)
 MiFi	Mobile WiFi, hotspot using a small portable router
 MII	Major Industry Identifier    (banking: part of PAN digits)
-MIIT	Ministry of Industry and Information Technology (China)
-mil	.mil "dot mil", US military use (domain name suffix)
+MIIT	Ministry of Industry and Information Technology (China's cabinet-level ministry, www.miit.gov.cn)
+mil	.mil "dot mil", US military use (domain name suffix assigned by IANA)
 milli-	m,  10 power  -3	- numeric, see also "prefix"
 MIME	Multipurpose Internet Mail Extensions (RFC-2045, RFC-2046)
 MIMO	Multiple Input Multiple Output (4G/5G antenna technology)
@@ -3437,7 +3440,7 @@ MISC	Minimal Instruction Set Computer (ISA classification)
 MISO	Master In, Slave Out (SPI wire, carries data from slave to master)
 MIT	Massachusetts Institute of Technology (education: private university, web.mit.edu)
 MitM	Man in the Middle (cybersecurity: type of cyber-attack)
-MITRE	R&D center (US non-profit: aviation, defense, cybersecurity, CVE, ATT&CK, etc., www.mitre.org)
+MITRE	R&D center (US nonprofit: aviation, defense, cybersecurity, CVE, ATT&CK, etc., www.mitre.org)
 ML	Machine Learning (data science)
 MLA	Modern Language Association (association for language, www.mla.org)
 MLB	Mobility Load Balancing
@@ -3451,6 +3454,7 @@ MLPPP	MP, MPPP, MLPPP: Multilink Point-to-Point Protocol (RFC-1990)
 MLSE	Maximum-Likelihood Sequence Estimator
 MLTS	Multi-line telephone system
 MM	Mobility Management (procedure)
+MMA	Mixed Martial Arts (sports: full-contact combat sport)
 MMC	Multi-Media Card
 mmdb	MaxMind GeoIP2 DataBase file (IP geolocation and network information)
 MMDS	Multi-channel Multi-point Distribution Service
@@ -3682,8 +3686,8 @@ NAS	Network Access Server (VPN endpoint)
 NAS	Network-Attached Storage (ISM data storage, networked)
 NAS	Non-Access Stratum, 4G: eNodeB-MME, 5G: NR-AMF (layer 3, TS 24.501)
 NASA	National Aeronautics and Space Administration (US space agency, www.nasa.gov)
-NASCAR	National Association for Stock Car Auto Racing, LLC (auto racing)
-NASDAQ	National Association of Securities Dealers Automated Quotations (IXIC)
+NASCAR	National Association for Stock Car Auto Racing, LLC (sports: US auto racing, www.nascar.com)
+NASDAQ	National Association of Securities Dealers Automated Quotations (sumbol "^IXIC", www.nasdaq.com)
 NASS	Network Attachment Subsystem
 NAT	Network Address Translation (RFC-3022)
 NaT	Not a Time (missing value in data)
@@ -3695,7 +3699,7 @@ NAVIC	Navigation Indian Constellation (Indian GPS)
 NAVSTAR	Navigation Satellite Timing and Ranging
 NB	Naive Bayes (AI: supervised ML model)
 NB-IoT	Narrow-Band Internet of Things, 3GPP LPWAN radio technology standard 
-NBA	National Basketball Association (North America sports league)
+NBA	National Basketball Association (sports: US sports league, www.nba.com)
 NBAP	Node-B Application Protocol (3G UMTS, TS 25.433)
 NBC	National Broadcasting Company (US TV channel, www.nbc.com)
 nbd	"no big deal" or "humble-bragging" (slang: downplay accomplishment, favor or gift)
@@ -3717,7 +3721,8 @@ Ncol	Natural Colors                 (color model)
 NCP	Network Control Protocol (protocol for PPP, OSI layer 2: data link)
 NCR	National Cash Register (US technology company, www.ncrvoyix.com)
 NCR	Non-Conformance Report (record of anything that does not meet predefined standards)
-NCSC	National Cyber Security Center (cybersecurity: UK organization, protect digital infrastructure)
+NCSA	National Cyber Security Alliance (US nonprofit, promotes cybersecurity awareness, www.staysafeonline.org)
+NCSC	National Cyber Security Center (cybersecurity: UK organization, protect digital infrastructure, www.gchq.gov.uk)
 ND	Neighbor Discovery, or Neighbor Discovery Protocol (network layer, RFC-1970, 2461, 4861)
 NDA	Non-Disclosure Agreement (agreement: legally binding contract)
 NDC	National Destination Code (ITU-T E.164)
@@ -3744,7 +3749,7 @@ NeRF	Neural Radiance Fields (AI: reconstructs 3D space from 2D images using mach
 NESAS	Network Element Security Assurance Scheme
 NESS	Network Element Services Signaling
 NEST	Network Slice Type
-net	.net "dot net, network infrastructures, now unrestricted (domain name suffix)
+net	.net "dot net, network infrastructures, now unrestricted (domain name suffix assigned by IANA)
 NET	Network Layer	(OSI layer 3)
 NetBIOS	Network Basic Input/Output System (API for computers to cnetwork over LAN.  port 137-9)
 NetBIOS-DGM	NetBIOS-Datagram Distribution Service (supports connectionless communication.  port 138)
@@ -3811,7 +3816,7 @@ NIDS	Network-based Intrusion Detection System (cybersecurity: security software 
 NIH	National Institutes of Health (US federal agency, www.nih.gov)
 NIMA	National Imagery and Mapping Agency (now known as NGA)
 NIPC	National Infrastructure Protection Center
-NIR	National Internet Registry (RIR organization for IP allocation)
+NIR	National Internet Registry (RIR organization for IP allocation, aso.icann.org)
 NIR	Non-Ionizing Radiation (insufficient energy to ionize atoms or molecules)
 NIRCam	Near Infrared Camera (instrument on JWST)
 NIS2	Network and Information Security Directive (EU cybersecurity legislation)
@@ -3876,7 +3881,7 @@ NPI	Numbering Plan Indicator
 NPM	Network Performance Monitoring (tracking, analyzing and managing network resources)
 NPN	Negative-Positive-Negative transistor layers  (uses electorns as carriers, turns on with positive volatage)
 NPN	Non-Public Network (TS 22.261 Release 16)
-NPO	Non-Profit Organization
+NPO	NonProfit Organization (advance a mission or public benefit, not financial gain)
 NPRACH	Narrowband Physical Random Access Channel (cell physical channel)
 NPSS	Narrowband Primary Synchronization Signal (cell physical signal)
 NPSTC	National Public Safety Telecommunications Council
@@ -3889,7 +3894,7 @@ NR-ARFCN	New Radio Absolute Radio-Frequency Channel Number
 NR-DC	New Radio - Dual Connectivity
 NR-U	New Radio-Unlicensed (unlicensed spectrum, eg: OMB, private)
 NR-UP	New Radio User Plane protocol stack: PHY,MAC,RLC,PDCP,AS
-NRA	National Rifle Association (US, gun-rights lobby group)
+NRA	National Rifle Association (US gun-rights lobby group, home.nra.org)
 NRDZ	National Radio Dynamic Zones
 NRF	Network function Repository Function (5G network function, TS 23.501, TS 29.510)
 NRM	Network Resource Model (TR 28.541)
@@ -4045,8 +4050,8 @@ ODMA	Opportunity Driven Multiple Access
 ODN	Optical Distribution Network
 ODS	Object Data Server
 ODTCH	ODMA Dedicated Traffic Channel
-OECD	Organization for Economic Co-operation and Development, 1961- (www.oecd.org)
-OEEC	Organization for European Economic Co-operation, 1948-1961
+OECD	Organization for Economic Co-operation and Development, (1961, www.oecd.org)
+OEEC	Organization for European Economic Co-operation (1948-1961, now OECD)
 OEM	Original Equipment Manufacturer
 OEO	Optical to Electrical to Optical
 OFB	Output Feedback (cipher mode)
@@ -4090,7 +4095,7 @@ on-hook		idle circuit, no call in-progress
 ONAP	Open Networking Automation Platform (open-source, orchestration and automation framework)
 ONC	Open Network Computing (RFC-1057)
 ONE	Optical Network Element
-ONF	Open Networking Foundation (non-profit operator-led consortium, www.opennetworking.org)
+ONF	Open Networking Foundation (nonprofit operator-led consortium, www.opennetworking.org)
 ONI	ICT Operations Network and IT
 Onion 	Onion routing, technique for anonymous communication over computer networks
 Onion Browser	privacy-focused web browser for Tor project, www.torproject.org
@@ -4109,7 +4114,7 @@ Oozie	Apache workflow scheduler system to manage Hadoop jobs
 OP	"original poster", "original post" (slang: person or post that started the discussion)
 OP	Operating Procedures (business process)
 OPC	Open Platform Communications
-OPEC	Organization of Petroleum Exporting Countries (oil cartel of 13 countries)
+OPEC	Organization of Petroleum Exporting Countries (oil cartel of 13 countries, www.opec.org)
 OpenACC	Open Accelerators (framework for parallel computing)
 OpenCL	Open Computing Language (framework for writing computer programs)
 OpenFlow	ONF communication protocol for SDN networking
@@ -4143,7 +4148,7 @@ Orange	Orange SA, aka France Télécom SA (French mobile operator)
 ORB	Oriented FAST and Rotated BRIEF (algorithm to detect and describe keypoints in images)
 OrBAC	Organization-Based Access Control (cybersecurity: access control, permissions based on organization)
 orchestration	automation of management tasks for private and public clouds
-org	.org "dot org", organizations, now unrestricted (domain name suffix)
+org	.org "dot org", organizations, now unrestricted (domain name suffix assigned by IANA)
 ORI	Open Radio Equipment Interface
 ORM	Object-Relational Mapping (bridges RDBMS and OOP languages)
 ORQ	Operational ReQuest Management
@@ -4154,7 +4159,7 @@ OSC	Operations Support Center
 OSCAR	Open System for Communication in Realtime (protocol for AIM by AOL)
 OSCP	Offensive Security Certified Professional (cybersecurity: certification)
 OSD	Open Source Definition (standard for open-source software by OSI)
-OSDL	Open Source Development Labs (non-profit technology consortium, obsolete, 2000-2007)
+OSDL	Open Source Development Labs (obsolete 2000-2007, merged into Linux Foundation)
 OSEP	Offensive Security Experienced Penetration Tester (cybersecurity: certification)
 OSF	Open Software Foundation (obsolete, see TOG)
 OSG	Open Source Group
@@ -4204,7 +4209,7 @@ OvS	Open vSwitch (open-source, production-quality, multilayer virtual switch, Ap
 OVSDB	Open Virtual Switch Database
 OVSF	Orthogonal Variable Spreading Factor
 OWA	Outlook Web Access (Microsoft Office Outlook web application)
-OWASP	Open Worldwide Application Security Project (cybersecurity: non-profit organization, www.owasp.org)
+OWASP	Open Worldwide Application Security Project (cybersecurity: nonprofit organization, www.owasp.org)
 OWASP Top 10	Top 10 Security Risks by OWASP, www.owasp.org/projects/top-ten
 OWE	Opportunistic Wireless Encryption (cybersecurity: WPA3, 2017, Wi-Fi unauthenticated but encrypted communication on open Wi-Fi networks, RFC-8110)
 OWL	Web Ontology Language
@@ -4251,7 +4256,7 @@ PBCH	Physical Broadcast Channel (air interface channel)
 PBKDF2	Password-Based Key Derivation Function 2 (RFC-6070, hash algorithm, FIPS compliant)
 PBN	Performance Based Navigation (aviation: navigation based on performance of aircraft, ICAO Doc 9613)
 PBQ	Performance-Based Questions (exam items designed to test real-world problems)
-PBS	Public Broadcasting Service (non-profit, educational TV channel in US)
+PBS	Public Broadcasting Service (nonprofit, educational TV channel in US, www.pbs.org)
 PBT	Pulse-Based Transmission                   (light signal modulation technique)
 PBX	Private Branch Exchange
 PC	Personal Computer
@@ -4266,7 +4271,7 @@ PCB	Process Control Block
 PCBC	Propagating Cipher Block Chaining (cipher mode)
 PCC	Policy and Charging Control (PCRF + PCEF, TS 23.203)
 PCC	Primary Component Carrier (Carrier Aggregation chunk)
-PCCA	Portable Computer and Communications Association
+PCCA	Portable Computer and Communications Association (standardized AT command set, 3GPP TS 27.007)
 PCCH	Paging Control Channel (MAC-RLC logical channel)
 PCCPCH	Physical Common Control Packet Channel
 PCEF	Policy and Charging Enforcement Function
@@ -4341,7 +4346,7 @@ Perl	interpreted high-level general-purpose programming language (1987, www.perl
 PES	PSTN/ISDN Emulation Subsystem (IP services to analog devices)
 PET	Poly-Ethylene Terephthalate (type of plastic)
 PET	Positron Emission Tomography (medical scan, radiation bloodstream imaging)
-PETA	People for Ethical Treatment of Animals (organization)
+PETA	People for Ethical Treatment of Animals (US animal rights organization, www.peta.org)
 peta-	P,  10 power  15	- numeric, see also "prefix"
 PEX	Peer Exchange (feature of BitTorrent peer-to-peer protocol)
 PFC	Priority Flow Control (IEEE 802.1q, Data Link layer 2 flow control)
@@ -4349,7 +4354,7 @@ PFCP	Packet Forwarding Control Protocol (Sx/N4 interface)
 PFD	Packet Flow Description (SMF rules to UPF)
 PFDF	Packet Flow Description Function
 PG	Provisioning Gateway
-PGA	Professional Golfer’s Association (sports association)
+PGA	Professional Golfer’s Association (sports: golf association, 1916, www.pga.com)
 PGP	Pretty Good Privacy, encryption program
 PGW	Packet Data Network Gateway (4G LTE)
 PHB	Per-Hop Behaviors (how each network device handles packets at every hop to provide QoS)
@@ -4381,7 +4386,7 @@ ping	TCP/IP command: check connectivity, usage: "ping <name/ip addr>"
 PIOPS	EBS Provisioned IOPS (AWS high performance cloud databases service)
 pip	Python package management tool (pip.pypa.io/en/stable)
 PIPEDA	Personal Information Protection and Electronic Documents Act (Canada)
-PIR	Public Interest Registry (ISOC non-profit organization, manages .org domain, www.pir.org)
+PIR	Public Interest Registry (ISOC nonprofit organization, manages .org domain, www.pir.org)
 PIREP	Pilot Report  (aviation:  report of actual weather conditions encountered during flight)
 PIV	Personal Identity Verification (US Federal Employees and Contractors, FIPS 201-3)
 PJL	Page Job Language
@@ -4701,8 +4706,8 @@ RDA	Remote Database Access
 RDAP	Registration Data Access Protocol (RFC STD 95, RIR query tool, search.arin.net/rdap)
 RDBMS	Relational Database Management System, i.e. MySQL, Oracle, DB2, etc.
 RDD	Resilient Distributed Dataset
-RDF	Resource Description Framework
-RDFS	Resource Description Framework Schema
+RDF	Resource Description Framework (method to describe and exchange graph data, www.w3.org/TR/PR-rdf-syntax/Overview.html)
+RDFS	Resource Description Framework Schema (RDF data model)
 RDI	Restricted Digital Information
 RDIMM	Registered DIMM (RAM classification, critical systems: servers/workstations)
 RDMA	Remote Direct Memory Access
@@ -4893,7 +4898,7 @@ RSIP	Realm Specific IP (RFC-3102, alternative to NAT)
 RSL	Radio signaling Link
 RSM	Remote Switching Module
 RSN	Robust Security Network (IEEE 802.11i)
-RSNA	Robust Security Network Association
+RSNA	Robust Security Network Association (secure link between Wi-Fi client and AP, IEEE 802.11i) 
 RSO	Reduced Sign-On (term used for SSO being impractical different levels of secure access)
 RSRP	Reference Signal Received Power (signal power, dBm, LTE only)
 RSRQ	Reference Signal Received Quality (signal quality, dB, LTE only)
@@ -4924,7 +4929,7 @@ RTMI	Radio Telefono Mobile Integrato
 RTN	Return Link
 RTN	Routing Transfer Number, or ABA, 9-digits (banking)
 RTO	Recovery Time Objective (cybersecurity: maximum acceptable down-time)
-RTO	Regional Transmission Organizations (non-profit, public-benefit corporations)
+RTO	Regional Transmission Organizations (nonprofit, public-benefit corporations)
 RTO	Retransmission Timeout
 RTOS	Real-Time Operating System (used in embedded application)
 RTP	Real-Time Transport Protocol (RFC-1889)
@@ -5232,7 +5237,7 @@ SKEME	Secure Key Exchange Method for Internet (cybersecurity: key-agreement prot
 Skibidi Toilet	toilets with human heads that sing and attack (slang: brainrot, appeal lies in its absurdity)
 SKIP	Simple Key-Management for Internet Protocol (RFC-2356)
 SKMS	Service Knowledge Management System (ITIL)
-SKOS	Simple Knowledge Organization System
+SKOS	Simple Knowledge Organization System (RDF-based data model for KOS, www.w3.org/TR/skos-reference)
 SKU	Stock Keeping Unit (barcode: inventory tracking identifier)
 SL	NTN Service Link (VSAT to HAPS)
 SL	SideLink, D2D communication (TR 38.885)
@@ -5327,6 +5332,7 @@ SOH	Start Of Heading		  1 0x01 (ASCII/ISO 1745 control character)
 SOHC	Single Overhead Camshaft (engine design with one camshafts in combustion chamber)
 SOHO	Small Office/Home Office
 SoL	Safety of Life service (top priority GPS service)
+SOLAS	International Convention for the Safety of Life at Sea (international maritime safety treaty by IMO)
 SOLAS	Safety of Life at Sea, maritime safety standards
 SOLR	open-source search server by Apache (big data, port 8983)
 SoLSA	Support of Localised Service Area (TS 23.073, GSM Phase 2+ feature)
@@ -5679,11 +5685,12 @@ TIL	"today i learned" (slang: recently learned something interesting or surprisi
 time		data type, primitive:     temporal values (12:30:45)
 TIME	Timestamp (UDP option, two 4-byte unsigned timestamp fields)
 TIN	Taxpayer Identification Number (identifies any taxpayer in US.  IRS issues EIN, ITIN, ATIN, PTIN.  SSA issues SSN)
-TIP	Telecom Infra Project (organization for 2G/3G/4G/5G OpenRAN)
+TIP	Telecom Infra Project (organization for 2G/3G/4G/5G OpenRAN, www.telecominfraproject.com)
 TIP	Threat Intelligence Platform (cybersecurity: application that collects and analyzes threat intelligence)
 TIRKS	Trunks Integrated Record Keeping System (inventory and control for telephone network circuits)
 TISPAN	Telecom & Internet converged Services & Protocols for Advanced Networks (ES 282 003)
 Tk	"tee-kay", see "Tcl/tk" (cross-platform widget toolkit, 1991, www.tcl-lang.org)
+TKD	Taekwondo (sports: Korean martial art and combat sport)
 TKIP	Temporal Key Integrity Protocol (WPA encryption key)
 TL1	Transaction Language 1
 TL;DR	"too long;didn’t read" (slang: summarize and skip the lengthy content, also "TLDR")
@@ -5716,7 +5723,7 @@ TNC	Threaded Neil Concelman (coaxial cable connector)
 TNGF	Trusted Non-3GPP Gateway Function (TS 23.501 sec 4.2.8, trusted non-3GPP access)
 TNI	Total Network Inventory (network inventory software)
 TNL	Transport Network Layer
-TNLA	Transport Network Layer Association
+TNLA	Transport Network Layer Association (logical, transport-level link, 3GPP TS 38.413)
 TOA	Terms of Agreement (user agreement for services)
 ToC	Table of Content (structured list of document’s chapters, sections or topics)
 TOC	Talk to OSCAR (protocol for AIM by AOL)
@@ -5778,7 +5785,7 @@ TSCTSF	Time Sensitive Communication Time Synchronization Function
 TSDANC	Technical Information, Symptoms, Diagnostics, Action, Next Action, Comments
 TSG	Technical Specification Groups (RAN, CT and SA)
 TSK	Transient Session Key (IEEE 802.11i, RFC-3748)
-TSMC	Taiwan Semiconductor Manufacturing Company Limited (semiconductor manufacturer, www.tsmc.com)
+TSMC	Taiwan Semiconductor Manufacturing Company Limited (Taiwan, semiconductor manufacturer, www.tsmc.com)
 TSN	Time-Sensitive Networking (IEEE 802.1Qcc, TS 24.519)
 TSN	Transmission Sequence Number (32-bit number in SCTP)
 TSO	TCP Segmentation Offload (NIC feature, splits large TCP packets, instead of the CPUs)
@@ -5892,6 +5899,7 @@ ULR	Update Location Request (DIAMETER message, MME to HSS)
 ULSI	Ultra-Large-Scale Integration (integrated chip with million+ transistors, mid-1980s)
 UM	Unacknowledged Mode - Radio Link Control mode (TS 38.322)
 UMB	Ultra Mobile Broadband (4G defunct technology)
+UMC	United Microelectronics Corporation (Taiwan, semiconductor manufacturer, www.umc.com)
 UMH	Upstream Multicast Hop
 UML	Unified Modeling Language (visual modeling language)
 uMTC	critical Machine-Type Communications
@@ -6236,7 +6244,7 @@ WSN	Wireless Sensor Network
 WSP	Wireless Service Provider
 WSP	Wireless Session Protocol          (WAP Protocol stack: session layer)
 WSRD	Wireless Spectrum R&D Interagency Working Group (US R&D under NITRD)
-WTA	Women's Tennis Association (sports: organizing body)
+WTA	Women's Tennis Association (sports: women’s professional tennis, www.wtatennis.com)
 WTDC	World Telecommunications Development Conference
 WTF	"what the f**k" (slang: expression of incredulity or annoyance)
 WTH	"what the hell" (slang: expression of incredulity or annoyance)
@@ -6251,7 +6259,8 @@ WUS	Wake Up Signal
 WWAN	Wireless Wide Area Network (type of WAN network)
 WWC	Wireless-Wireline Convergence (BBF TR-470)
 WWDW	Wideband Wave Division Multiplexing
-WWE	World Wrestling Entertainment (sports association)
+WWE	World Wrestling Entertainment (sports: professional wrestling, www.wwe.com)
+WWF	World Wildlife Fund (international conservation organization, 1961, www.worldwildlife.org)
 WWI	Wireless World Initiative
 WWSF	WebRTC Web Server Function
 www	World Wide Web ("internet", "www", "w3", web-page subdomain)
