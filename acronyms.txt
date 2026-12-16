@@ -331,7 +331,7 @@ AKM	Authentication and Key Management (cryptography: IEEE 802.11i, RFC-3748)
 AKMA	Authentication and Key Management for Applications (cryptography: TS 33.535)
 AKS	Azure Kubernetes Service (managed Kubernetes service by Microsoft)
 ALCAP	Access Link Control Application Protocol (TS 25.246 and TS 25.414)
-ALENA	French: "Accord de Libre-Ã‰change Nord-AmÃ©ricain", English: "NAFTA"
+ALENA	French: "Accord de Libre-echange Nord-Americain", English: "NAFTA"
 ALG	Application Level Gateways (components that inspect and modify data at application layer)
 algorithm	set of rules that solve a problem
 ALI	Automatic Location Information (location details to PSAP)
@@ -347,7 +347,7 @@ AM	Accounting Management (NMS process)
 AM	Acknowledged Mode - Radio Link Control mode (TS 38.322)
 AM	Amplitude Modulation                       (analog signal modulation technique)
 am	Latin: "ante meridiem",  English: "after midnight, before noon"
-AMA	"ask me anything" (slang: reddit Q&A forum)
+AMA	"ask me anything" (slang: Reddit Q&A forum)
 AMBER	America's Missing: Broadcast Emergency Response (US missing person alert)
 AMBR	Aggregate Maximum Bit Rate
 AMC	Adaptive Modulation and Coding
@@ -367,7 +367,7 @@ AN	Access Network
 AN-AAA	Access Network-Authentication, Authorization and Accounting
 ANC	Access Node Controller (AN + PCF)
 ANCP	Access Node Control Protocol (RFC-7256, TCP-based control protocol, port 6068)
-AND	logic operator:  basic:      Y = A "¢ B        def AND(a, b):  return a & b
+AND	logic operator:  basic:      Y = AB           def AND(a, b):  return a & b
 ANDSF	Access Network Discovery and Selection Function (TS 23.402)
 ANI	Artificial Narrow Intelligence (AI: specialized models for single tasks)
 ANI	Automatic Number Identification (caller number sent to PSAP)
@@ -605,7 +605,7 @@ BD	Blu-ray Disk (type of optical DAS hardware)
 BDA	Bi-Directional Amplifier
 BDD	Behavior Driven Development (Agile terminology)
 BDSG	Bundesdatenschutzgesetz (Germany's data privacy laws)
-BDT	Bureau de dÃ©veloppement des tÃ©lÃ©communications, "Telecommunication Development Bureau" (see "ITU-D")
+BDT	Bureau de developpement des telecommunications, "Telecommunication Development Bureau" (see "ITU-D")
 Beam	Apache's model to define and execute data processing pipelines
 BEC	Binary Erasure Channel
 BEC	Business Email Compromise (cybersecurity: phishing email)
@@ -936,7 +936,7 @@ CEO	Chief Executive Officer (executive position)
 CEP	Circuit Emulation over Packet (RFC-4842)
 Ceph	open-source, scalable platform for block, file and object storage
 CEPT	European Conference of Postal and Telecommunications Administrations (ITU WRC group, www.cept.org)
-CERN	French: "Conseil europÃ©en pour la recherche nuclÃ©aire", English: "European Organization for Nuclear Research"
+CERN	French: "Conseil europeen pour la recherche nucleaire", English: "European Organization for Nuclear Research"
 CERT	Computer Emergency Response Team (cybersecurity: specialized group of cybersecurity experts)
 CESoPSN	Circuit Emulation Service over Packet Switched Network (RFC-5086)
 CF	Compact Flash (memory card)
@@ -1804,7 +1804,7 @@ ELB	Elastic Load Balancing (AWS service)
 eLCS	enhanced Location Services
 ELF	Executable and Linkable Format
 ELF	Extremely Low Frequency
-eli5	"explain like i'm 5" (slang: reddit forum)
+eli5	"explain like i'm 5" (slang: Reddit forum or subreddit)
 ELIN	Emergency Location Identification Number
 ELINT	Electronic Emissions (SIGINT, focused on non-communication electronic signals, e.g. radar, weapons)
 ELINT	Electronic Intelligence (from intercepting electronics)
@@ -1873,6 +1873,7 @@ EOL	End of Options List (UDP option, indicates there are no more options)
 EoM	End of Maintenance (product lifecycle milestone)
 EOM	Extra-Ocular Movements (medical: standard part of a physical exam, for eyes)
 EoS	End of Sale (product lifecycle milestone)
+EOS	End of Service (when manufacturer or supplier ceases all technical support, maintenance and updates)
 EoSL	End of Service Life (product lifecycle milestone)
 EOT	End Of Transmission		  4 0x04 (ASCII/ISO 1745 control character)
 EOTP	Encrypted One-Time Pad (encrypted OTP)
@@ -2075,7 +2076,7 @@ FFT	Fast Fourier Transform (algorithm, math)
 FH	FrontHaul - transport between radio-RRU and radio-DU
 FHA	Federal Housing Administration (part of HUD, provides government-backed mortgage insurance)
 FHS	Filesystem Hierarchy Standard (directory structure and contents in Unix-like OS)
-FIA	FÃ©dÃ©ration Internationale de l'Automobile (sports: governing body for automobile racing, 1904, www.fia.com)
+FIA	Federation Internationale de l'Automobile (sports: governing body for automobile racing, 1904, www.fia.com)
 FIB	Fast Information Block (data burst of 256 bits)
 FIC	Fast Information Channel
 FICA	Federal Insurance Contributions Act, US federal payroll tax
@@ -2085,7 +2086,8 @@ FIDC	Federal Deposit Insurance Corporation (US federal agency)
 FIDO	Fast Identity Online (industry association for authentication standards, www.fidoalliance.org)
 FIFO	First-In, First-Out (scheduling algorithm)
 FIG	Fast Information Group
-FIM	FÃ©dÃ©ration Internationale de Motocyclisme (sports: governing body for motorcycle racing, 1904, www.fim-moto.com)
+FIM	Federated Identity Management (cybersecurity: security and access management approach)
+FIM	Federation Internationale de Motocyclisme (sports: governing body for motorcycle racing, 1904, www.fim-moto.com)
 FIN	FINish (TCP flag, 1-bit, no more data from sender, terminate connection)
 FinCEN	Financial Crimes Enforcement Network (banking: US Treasury bureau, www.fincen.gov)
 finna	going to, intending to (slang: originating from "fixing to")
@@ -2460,6 +2462,7 @@ HAM	Amateur Radio Service (world-wide radio service: AM, FM, SSB, CW, digital)
 HAN	Home Area Network (computer network)
 HANA	High-performance ANalytic Appliance (in-memory, column-oriented RDBMS by SAP)
 HAPS	High Altitude Platform Stations (WNN at 20 to 50 km, airships, balloons, etc.)
+HAR	HTTP Archive (open-source project that tracks detailed WWW metrics, www.httparchive.org)
 HARQ	Hybrid Automatic Repeat Request (layer 2, TS 25.309)
 HATEOAS	Hypermedia as the Engine of Application State (REST constraint)
 HB	Hardness Blackness, pencil grade (example: HB2, 7B, 9xxB, 4H, etc.)
@@ -3756,7 +3759,7 @@ NAK	Negative AcKnowledge		 21 0x15 (ASCII/ISO 1745 control character)
 Namf	5G Service-Based Interface exhibited by AMF
 NAN	Neighborhood Area Network (computer network)
 NaN	Not a Number (missing value in data)
-NAND	logic operator:  universal:  Y = (A "¢ B)'     def NAND(a, b): return NOT(AND(a, b))
+NAND	logic operator:  universal:  Y = (AB)'        def NAND(a, b): return NOT(AND(a, b))
 nano-	n,  10 power  -9	- numeric, see also "prefix"
 NANP	North American Numbering Plan
 NANPA	North American Numbering Plan Administrator
@@ -4150,6 +4153,7 @@ OFR	Office of Federal Register (prepare/publish US private/public laws)
 OG	"original", "original gangster" (slang: someone who's respected, exceptional, authentic)
 OGC	Open Geospatial Consortium (standards organization, www.ogc.org)
 OID	Object Identifier
+OIDC	OpenID Connect (identity authentication protocol built on top of OAuth 2.0, RFC-6749 and RFC-6750)
 OISC	One Instruction Set Computer (ISA classification)
 OISF	Open Information Security Foundation (cybersecurity: nonprofit organization, oisf.net)
 OKR	Objectives and Key Results (framework for objectives, results, progress and teams)
@@ -4276,7 +4280,7 @@ OT	Operational Technology
 OTA	Over-the-Air
 OTAC	One-Time Authentication Code or "OTP" (authentication: password valid for only one transaction)
 OTAF	Over-the-Air Function
-OTAN	French: "Organisation du traitÃ© de l'Atlantique nord", English: "NATO"
+OTAN	French: "Organisation du traite de l'Atlantique nord", English: "NATO"
 OTC	Over the Counter
 OTDOA	Observed Time Difference Of Arrival
 OTDR	Optical Time Domain Reflectometer (device to test optical fiber)
@@ -4818,6 +4822,7 @@ ReAct	Reasoning + Action (AI: prompt engineering framework for LLMs)
 REC	Radio Equipment Control
 record		data type, user-defined:  group of related fields
 red pill	accept the truth, even if it radically changes your worldview (slang: from "The Matrix" movie)
+Reddit	social media platform with ranked forums called "subreddit" (US, www.reddit.com)
 RedHat	Linux distribution and enterprise solution developed by RedHat/IBM
 RedShift	Amazon big data analytics & data warehouse on cloud (AWS service)
 reduce	shuffle, sort, reduce (big data processing concept)
@@ -4878,7 +4883,7 @@ RINGS	Resilient and Intelligent NextG Systems
 RIP	"Rest in Peace" (slang: failed, ruined or beyond repair; used humorously or dramatically)
 RIP	Request in Progress
 RIP	Routing Information Protocol (routing protocol, UDP, Layer 5, hop counts, RFC-1058 & 1723, port 520, AD=120)
-RIPE NCC  RÃ©seaux IP EuropÃ©ens Network Coordination Centre (RIR forEurope, Middle East, parts of Central Asia, www.ripe.net)
+RIPE NCC  Reseaux IP Europeens Network Coordination Centre (RIR forEurope, Middle East, parts of Central Asia, www.ripe.net)
 RIPEMD	RIPE Message Digest (hash function, algorithm, less popular than SHA)
 RIPv1	Routing Information Protocol version 1 (routing protocol, hop counts, classful,  does not support VLSM/CIDR)
 RIPv2	Routing Information Protocol version 2 (routing protocol, hop counts, classless, does supports VLSM/CIDR)
@@ -5838,6 +5843,7 @@ TNLA	Transport Network Layer Association (logical, transport-level link, 3GPP TS
 TOA	Terms of Agreement (user agreement for services)
 ToC	Table of Content (structured list of document's chapters, sections or topics)
 TOC	Talk to OSCAR (protocol for AIM by AOL)
+TOC	Time-to-Check (programming race condition: system verifies a condition)
 TOEFL	Test of English as a Foreign Language (standardized test)
 TOF	Time of Flight (time an object, particle or wave to travel a distance in a medium)
 TOFU	Trust On First Use (cybersecurity: cryptographic authentication security model)
@@ -5853,6 +5859,7 @@ ToS	Type of Service
 TOSLINK	Toshiba Link (digital audio connector, legacy, aka Optical)
 ToT	Tree-of-Thought (AI: prompt engineering framework for LLMs)
 TOTP	Time-based One-Time Password (RFC-6238, time-synchronized OTP)
+TOU	Time-to-Use (programming race condition: system acts based on earlier check, e.g. TOC)
 touch grass	log off, go outside (slang: insult implying someone is out of touch with reality)
 Tp	Planck temperature = 1.416784x10^32  K  (highest theoretically possible temperature)
 tp	Planck time 	   = 5.391247x10^-44 s  (smallest meaningful time in current physics)
@@ -6062,7 +6069,7 @@ USCIS	US Citizenship and Immigration Services (US federal agency, www.uscis.gov)
 USD	United States Dollar (currency)
 USDA	US Department of Agriculture (US federal agency, www.usda.gov)
 USIM	Universal Subscriber Identity Module (TS 31.102)
-USMCA	United States-Mexico-Canada Agreement
+USMCA	United States-Mexico-Canada Agreement (replaced NAFTA in 2020)
 USNG	United States National Grid (Mercator UTM-based location reference system)
 USP	Universal Signaling Point (Nortel)
 USP	User Services Platform (BBF TR-369)
@@ -6445,11 +6452,13 @@ YUM	Yellowdog Updater Modified (package management tool for Redhat-based Linux d
 ZB	Zettabyte	memory size, 10^21	1,180,591,620,717,411,303,424 Bytes
 ZBFW	Zone Based Firewall (groups network interfaces into logical "zones" and applies firewall policies)
 ZC	Zadoff-Chu, aka "FZC", complex-valued mathematical sequence applied to digital signal
+ZDO	Zigbee Device Object (standardized “identity and capability” layer for Zigbee devices)
 Zephyr	JIRA's test creation, execution, management environment
 zepto-	z,  10 power -21	- numeric, see also "prefix"
 ZETM	Zephyr Enterprise Test Management (application)
 zetta-	Z,  10 power  21	- numeric, see also "prefix"
 ZFS	Zettabyte File System (file system format based on COW)
+Zigbee	wireless standard for low-power, low-bandwidth PAN communication (IEEE 802.15.4)
 zip	compressed archive file (file extension)
 ZIP	Zone Improvement Plan (US ZIP code)
 Zookeeper	Apache distributed, open-source coordination service for distributed applications
