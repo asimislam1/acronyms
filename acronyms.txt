@@ -175,6 +175,7 @@
 802.11n		Wi-Fi4  2009  RF:   2.4/5 GHz   data rate:  600 Mbps   range:     250 m
 802.16	WiMAX, IEEE standard for MAN supporting fixed and  mobile BWA
 802.1q	"Dot1q", Virtual Local Area Network standard
+802.1Q	IEEE 802.1Q standard for VLAN network segmentation, aka "Dot1Q"
 802.1x	IEEE standard for authenticating devices on LAN or WLAN
 802.3	CAT-3 unshielded twisted pair (UTP) wiring
 802.3ab	Gigabit Ethernet, CAT-5 UTP wiring
@@ -1569,6 +1570,7 @@ DORA	Digital Operational Resilience Act (cybersecurity: compliance standard)
 DoS	Denial of Service (cybersecurity: cyber-attack; overwhelm computer, website or network with traffic)
 DOS	Disk Operating System (PC operating system)
 DOT	United States Department of Transportation (US government agency, www.transportation.gov)
+Dot1Q	IEEE 802.1Q standard for VLAN network segmentation
 double		data type, primitive:     decimal numbers (3.14, -0.5)
 DP	Data Plane (see "UP, User Plane")
 DP	Detection Point (notifications to service logic)
@@ -3046,6 +3048,7 @@ jar	Java Archive (file extension)
 Java	OOP programming language with WORA (Oracle Corporation, 1995, www.java.com)
 JAVAC	Java programming language Compiler
 JAX-RS	Jakarta RESTful Web Services (REST services)
+JBOD	just a bunch of disks or drives (architecture using multiple hard drives)
 JD	English: "Doctor of Jurisprudence" or "Doctor of Law", Latin: "Juris Doctorem" (graduate degree, law)
 JD	Job Description (requirements and outline of skills and responsibilities for a job)
 JDF	Java Development Kit
@@ -3358,6 +3361,7 @@ lumens	luminous flux (SI unit: amount of visible light emitted by a source)
 LUR	Location Update Response
 LUT	Look-Up Table (small memory block that implements any Boolean function)
 LVF	Location Validation Function
+LVM	Logical Volume Manager (Linux device mapper framework)
 LVN	Licensed Vocational Nurse (certification, clinical healthcare)
 LWA	LTE-WLAN Aggregation
 LWAAP	LTE-WLAN Aggregation Adaptation Protocol
@@ -3387,6 +3391,7 @@ MAE	Mean Absolute Error (statistics: evaluation metric, lower is better)
 MAG	Mobility Access Gateway
 MAHO	Mobile Assisted Hand-Over
 MAI	Multiple Access Interference
+MAID	Massive Array of Idle Drives (using hundreds to thousands of hard drives)
 MAN	Metropolitan Area Network (large area network, covers 5-50 km)
 MANET	Mobile Ad Hoc Network (type of decentralized wireless network)
 MANO	Management and Orchestration
@@ -3747,7 +3752,7 @@ MTSI	Multimedia Telephony Service for IMS
 MTSO	Mobile Telephone Switching Office
 MTTA	Mean Time to Acknowledge (incident metric)
 MTTF	Mean Time to Failure (incident metric)
-MTTR	Mean Time to Resolve or Repair/Recover/Respond (incident metric: average time to restore an entity)
+MTTR	Mean Time to Repair/Resolve/Recover/Respond (incident metric: average time to restore an entity)
 MTU	Maximum Transmission Unit (TCP/IP, largest size of a network packet)
 MU	Multiple Users
 mu-MIMO	multi user Multiple Input-Multiple Output (5G technology)
@@ -5980,7 +5985,7 @@ TTL	Time to Live (IP message, limits packet lifespan to prevent infinite looping
 TTL	Transistor Transistor Logic
 tTLD	testing Top-Level Domains (internet domains)
 TTM	Time to Market (business term)
-TTP	Tactics, Techniques and Procedures
+TTP	Tactics, Techniques and Procedures (objectives, methods, repeatable steps)
 TTP	Trusted Third Parties (authority or agent trusted by others)
 TTR	Time to Resolve (business metric)
 TTS	Text (transcription) and Text to Speech
@@ -6229,7 +6234,7 @@ VIP	Virtual Internet Protocol (IETF)
 VIRUS	Vital Information Resource Under Siege (malicious software)
 VIS	Visible radiation (wavelengths between 400 nm and 800 nm)
 VIX	CBOE Volatility Index10 (US financial market volatility index)
-VLAN	Virtual Local Area Network (IEEE 802.1q, "Dot1q")
+VLAN	Virtual Local Area Network (IEEE 802.1Q, network segmentation technologies)
 VLC	Variable Length Code
 VLC	VideoLAN Client (free, open-source, portable, cross-platform media player and streaming server)
 VLC	Visible Light Communication (400-800 THz, 780 375 nm)
@@ -6312,7 +6317,7 @@ VVM	Visual Voice Mail
 VVV	Volume, Velocity, Variety (big data concept)
 vw	CSS/HTML styles:  Viewport Width,    1vw = 1% of browser window width
 VWAP	Volume Weighted Average Price, aka "Aroon" (stock market trading indicators)
-VxLAN	Virtual Extensible Local Area Network
+VxLAN	Virtual Extensible Local Area Network (RF-7248, network segmentation technologies)
 W-2	IRS employee wage and tax statement (US tax document)
 W-5GAN	Wireline 5G Access Network
 W-5GBAN	Wireline BBF Access Network (BBF specification)
@@ -6407,6 +6412,7 @@ woke	socially aware (slang: especially about racism and inequality)
 WOLA	Weighted Overlap and Add
 WORA	Write Once Run Anywhere   (Sun Microsystem 1995 slogan for JAVA, also "WORE")
 WORE	Write Once Run Everywhere (Sun Microsystem 1995 slogan for JAVA, also "WORA")
+WORO	Write Once, Read Occasionally (immutable data storage method)
 WPA	Wi-Fi Protected Access, TKIP/AES (IEEE 802.11i standard, 1999)
 WPA2	Wi-Fi Protected Access, version 2, AES (IEEE 802.11i standard, 2004)
 WPA3	Wi-Fi Protected Access, version 3, AES (IEEE 802.11i standard, 2018)
